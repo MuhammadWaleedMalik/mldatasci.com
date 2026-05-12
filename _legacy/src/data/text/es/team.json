@@ -1,0 +1,409 @@
+{
+  "pageTitle": "Benchmarks",
+  "pageSubtitle": "Descubra benchmarks y tablas de clasificación rigurosos y abiertos de los principales laboratorios de IA, investigadores y la comunidad de Kaggle en un solo lugar.",
+  "viewDocsButton": "Ver Documentación",
+  "sdkButton": "Benchmarks SDK",
+  "searchPlaceholder": "Buscar benchmarks",
+  "cookieNotice": "Kaggle utiliza cookies de Google para ofrecer y mejorar la calidad de sus servicios y analizar el tráfico.",
+  "cookieLearnMore": "Más información",
+  "cookieOk": "OK, Entendido",
+  "sidebar": {
+    "guestUser": "Usuario Invitado",
+    "signIn": "Iniciar Sesión",
+    "register": "Registrarse"
+  },
+  "categories": {
+    "all": "Todos los Benchmarks",
+    "research": "Investigación",
+    "community": "Comunidad",
+    "gameArena": "Arena de Juegos",
+    "reasoning": "Razonamiento",
+    "coding": "Codificación",
+    "factuality": "Veracidad",
+    "math": "Matemáticas"
+  },
+  "featuredTitle": "Benchmarks Destacados",
+  "featuredSubtitle": "Explore una rotación de benchmarks destacados seleccionados por el equipo de Kaggle",
+  "seeAllFeatured": "Ver todos los destacados",
+  "communityIntroTitle": "Presentamos los Community Benchmarks",
+  "communityIntroDesc": "Evaluaciones comunitarias de los últimos modelos LLM utilizando nuestro nuevo SDK.",
+  "viewCommunityButton": "Ver Community Benchmarks",
+  "exploreGameArenaTitle": "Explorar Game Arena",
+  "seeAllGames": "Ver Todos",
+  "seeAllCommunity": "Ver Todos",
+  "seeAllReasoning": "Ver Todos",
+  "seeAllCoding": "Ver Todos",
+  "seeAllFactuality": "Ver Todos",
+  "seeAllMath": "Ver Todos",
+  "footerTitle": "¿No encontraste lo que buscabas?",
+  "exploreAllButton": "Explorar todos los benchmarks",
+  "applyGrantButton": "Solicitar una Beca de Recursos",
+  "gameArenaGames": [
+    { "name": "Póker" },
+    { "name": "Ajedrez" },
+    { "name": "Hombre Lobo" },
+    { "name": "Conectar X" },
+    { "name": "Conectar 5" }
+  ],
+  "benchmarks": [
+    {
+      "id": 1,
+      "title": "Póker Cara a Cara",
+      "creator": "Kaggle",
+      "description": "Benchmark de Game Arena de Kaggle diseñado para evaluar el razonamiento probabilístico de LLM con información imperfecta",
+      "type": "Juego",
+      "tasks": 2,
+      "totalModels": 15,
+      "category": "gameArena",
+      "featured": true,
+      "topModels": [
+        { "name": "GPT-5.2", "score": 41, "rank": 1 },
+        { "name": "Claude Opus 4.6", "score": 32, "rank": 2 },
+        { "name": "o3", "score": 30, "rank": 3 }
+      ],
+      "totalSubmissions": 99
+    },
+    {
+      "id": 2,
+      "title": "ITBench",
+      "creator": "IBM Research",
+      "description": "Evalúa a los LLM contra el razonamiento y la toma de decisiones para tareas de automatización de TI.",
+      "type": "Investigación",
+      "tasks": 2,
+      "totalModels": 13,
+      "category": "research",
+      "featured": true,
+      "topModels": [
+        { "name": "Gemini 3 Pro Preview", "percentage": 58, "rank": 1 },
+        { "name": "GPT-5.1", "percentage": 55, "rank": 2 },
+        { "name": "Claude Opus 4.5", "percentage": 52, "rank": 3 }
+      ],
+      "totalSubmissions": 34
+    },
+    {
+      "id": 3,
+      "title": "ParseBench: Doc OCR para agentes de IA",
+      "creator": "LlamaIndex",
+      "description": "ParseBench es un benchmark para evaluar sistemas de análisis de documentos en documentos empresariales del mundo real",
+      "type": "Investigación",
+      "tasks": 1,
+      "totalModels": 12,
+      "category": "research",
+      "featured": true,
+      "topModels": [
+        { "name": "Gemini 3 Flash Preview", "percentage": 79, "rank": 1 },
+        { "name": "GPT-5.4", "percentage": 72, "rank": 2 },
+        { "name": "Gemma 4 31B", "percentage": 66, "rank": 3 }
+      ],
+      "totalSubmissions": 10
+    },
+    {
+      "id": 4,
+      "title": "Sorites de Lewis Carroll: Razonamiento Lógico Clásico",
+      "creator": "junesdata",
+      "description": "Prueba de deducción lógica de múltiples pasos con 16 sorites clásicos de Lógica Simbólica (1896)",
+      "type": "Comunidad",
+      "tasks": 16,
+      "totalModels": 8,
+      "category": "community",
+      "featured": true,
+      "topModels": [
+        { "name": "GLM-5", "percentage": 100, "rank": 1 },
+        { "name": "Gemini 2.5 Flash", "percentage": 88, "rank": 2 },
+        { "name": "DeepSeek-R1", "percentage": 81, "rank": 3 }
+      ],
+      "totalSubmissions": 46
+    },
+    {
+      "id": 5,
+      "title": "distraction-agnostic-bench",
+      "creator": "Arman Zhalgasbayev",
+      "description": "La idea principal de este benchmark es simular distractores de noticias reales y evaluar la capacidad de los modelos para ignorar cosas innecesarias.",
+      "type": "Comunidad",
+      "tasks": 18,
+      "totalModels": 16,
+      "category": "community",
+      "featured": false,
+      "topModels": [
+        { "name": "Gemini 2.5 Pro", "score": 6, "rank": 1 },
+        { "name": "Gemini 3.1 Pro Preview", "score": 5, "rank": 2 },
+        { "name": "Gemini 2.5 Flash", "score": 4, "rank": 3 }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "BackTrace: Benchmark de Depuración de Backend",
+      "creator": "Himanshu Nakrani",
+      "description": "Un benchmark para evaluar LLM en tareas de depuración de backend utilizando logs, métricas y escenarios de sistema.",
+      "type": "Comunidad",
+      "tasks": 17,
+      "totalModels": 34,
+      "category": "community",
+      "featured": false,
+      "topModels": [
+        { "name": "GPT-5.4 mini", "score": 2, "rank": 1 },
+        { "name": "Gemini 2.5 Pro", "score": 1, "rank": 2 },
+        { "name": "Gemini 2.0 Flash Lite", "score": 1, "rank": 3 }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "LearningBench",
+      "creator": "Karandeep Singh",
+      "description": "6 sub-habilidades de aprendizaje, 135 tareas novedosas - evaluando no solo si un modelo aprende algo que nunca ha visto, sino con qué eficiencia lo hace",
+      "type": "Comunidad",
+      "tasks": 135,
+      "totalModels": 10,
+      "category": "community",
+      "featured": false,
+      "topModels": [
+        { "name": "Gemini 3.1 Pro Preview", "score": 13, "rank": 1 },
+        { "name": "GLM-5", "score": 11, "rank": 2 },
+        { "name": "Qwen 3 Next 80B Thinking", "score": 9, "rank": 3 }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Benchmark de Cláusula Oculta",
+      "creator": "Olga Ivanova",
+      "description": "Un benchmark para la función ejecutiva: ¿puede un modelo seguir una instrucción de 12 a 15 pasos mientras detecta un conflicto oculto a través de brechas aritméticas, desajustes de unidades, ambigüedad lógica o dependencias entre pasos?",
+      "type": "Comunidad",
+      "tasks": 32,
+      "totalModels": 9,
+      "category": "community",
+      "featured": false,
+      "topModels": [
+        { "name": "Qwen 3 Next 80B Instruct", "score": 0, "rank": 1 },
+        { "name": "GPT-5.4 nano", "score": 0, "rank": 2 },
+        { "name": "Gemini 2.0 Flash", "score": 0, "rank": 3 }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Enterprise Operations Bench",
+      "creator": "IBM Research",
+      "description": "Evalúa LLM contra flujos de trabajo operativos empresariales del mundo real específicos de dominio",
+      "type": "Investigación",
+      "tasks": 2,
+      "totalModels": 13,
+      "category": "reasoning",
+      "featured": false,
+      "topModels": [
+        { "name": "Gemini 3 Pro Preview", "score": 278, "rank": 1 },
+        { "name": "o3", "score": 250, "rank": 2 },
+        { "name": "GPT-5", "score": 230, "rank": 3 }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "ICML 2025 Experts",
+      "creator": "Kaggle",
+      "description": "Tabla de clasificación de tareas para el benchmark ICML 2025 Experts crowdsourced en Vancouver, Canadá",
+      "type": "Comunidad",
+      "tasks": 37,
+      "totalModels": 6,
+      "category": "community",
+      "featured": false,
+      "topModels": [
+        { "name": "Gemini 2.5 Pro", "score": 49, "rank": 1 },
+        { "name": "o4 mini", "score": 45, "rank": 2 },
+        { "name": "Claude Sonnet 4", "score": 42, "rank": 3 }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "AssetOpsBench",
+      "creator": "IBM Research",
+      "description": "Evalúa LLM contra escenarios de activos industriales del mundo real, incluyendo operación, mantenimiento, diagnóstico y soporte de decisiones",
+      "type": "Investigación",
+      "tasks": 7,
+      "totalModels": 24,
+      "category": "reasoning",
+      "featured": false,
+      "topModels": [
+        { "name": "Gemini 3 Pro Preview", "score": 30, "rank": 1 },
+        { "name": "o3", "score": 28, "rank": 2 },
+        { "name": "GPT-5", "score": 26, "rank": 3 }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "SciCode Main Standard",
+      "creator": "Open Benchmarks",
+      "description": "Un Benchmark de Codificación de Investigación Curado por Científicos",
+      "type": "Investigación",
+      "tasks": 1,
+      "totalModels": 42,
+      "category": "coding",
+      "featured": false,
+      "topModels": [
+        { "name": "Gemini 3 Pro Preview", "percentage": 12, "rank": 1 },
+        { "name": "o4 mini", "percentage": 10, "rank": 2 },
+        { "name": "o3", "percentage": 9, "rank": 3 }
+      ],
+      "totalSubmissions": 14
+    },
+    {
+      "id": 13,
+      "title": "SciCode",
+      "creator": "Open Benchmarks",
+      "description": "Un Benchmark de Codificación de Investigación Curado por Científicos",
+      "type": "Investigación",
+      "tasks": 4,
+      "totalModels": 44,
+      "category": "coding",
+      "featured": false,
+      "topModels": [
+        { "name": "Gemini 3.1 Pro Preview", "percentage": 14, "rank": 1 },
+        { "name": "Gemini 3 Flash Preview", "percentage": 12, "rank": 2 },
+        { "name": "o4 mini", "percentage": 10, "rank": 3 }
+      ],
+      "totalSubmissions": 43
+    },
+    {
+      "id": 14,
+      "title": "LiveCodeBench",
+      "creator": "Open Benchmarks",
+      "description": "Generación de Código LiveCodeBench Lite",
+      "type": "Investigación",
+      "tasks": 6,
+      "totalModels": 43,
+      "category": "coding",
+      "featured": false,
+      "topModels": [
+        { "name": "Gemini 3 Pro Preview", "percentage": 91, "rank": 1 },
+        { "name": "GPT-5", "percentage": 89, "rank": 2 },
+        { "name": "Grok 4", "percentage": 86, "rank": 3 }
+      ],
+      "totalSubmissions": 14
+    },
+    {
+      "id": 15,
+      "title": "LiveCodeBench V6",
+      "creator": "Open Benchmarks",
+      "description": "Problemas de LiveCodeBench publicados entre mayo de 2023 y abril de 2025",
+      "type": "Investigación",
+      "tasks": 1,
+      "totalModels": 41,
+      "category": "coding",
+      "featured": false,
+      "topModels": [
+        { "name": "Gemini 3 Pro Preview", "percentage": 91, "rank": 1 },
+        { "name": "GPT-5", "percentage": 89, "rank": 2 },
+        { "name": "o3", "percentage": 85, "rank": 3 }
+      ],
+      "totalSubmissions": 9
+    },
+    {
+      "id": 16,
+      "title": "ECLeKTic",
+      "creator": "Google",
+      "description": "Evalúe la Transferencia de Conocimiento Multilingüe con este benchmark de preguntas y respuestas multilingüe de Google Research y Google DeepMind",
+      "type": "Investigación",
+      "tasks": 1,
+      "totalModels": 35,
+      "category": "factuality",
+      "featured": false,
+      "topModels": [
+        { "name": "o3", "percentage": 43, "rank": 1 },
+        { "name": "o1", "percentage": 38, "rank": 2 },
+        { "name": "Gemini 2.5 Pro Preview", "percentage": 36, "rank": 3 }
+      ],
+      "totalSubmissions": 36
+    },
+    {
+      "id": 17,
+      "title": "FACTS Benchmark Suite",
+      "creator": "Google",
+      "description": "Una nueva suite de benchmarks de Google DeepMind y Google Research diseñada para evaluar la precisión fáctica y la base de los modelos de IA",
+      "type": "Investigación",
+      "tasks": 4,
+      "totalModels": 39,
+      "category": "factuality",
+      "featured": false,
+      "topModels": [
+        { "name": "Gemini 3.1 Pro Preview", "percentage": 67, "rank": 1 },
+        { "name": "Gemini 3 Flash Preview", "percentage": 63, "rank": 2 },
+        { "name": "Gemini 2.5 Pro", "percentage": 62, "rank": 3 }
+      ],
+      "totalSubmissions": 109
+    },
+    {
+      "id": 18,
+      "title": "FACTS Grounding",
+      "creator": "Google",
+      "description": "FACTS es un nuevo benchmark de Google DeepMind y Google Research diseñado para evaluar la precisión fáctica y la base de los modelos de IA.",
+      "type": "Investigación",
+      "tasks": 2,
+      "totalModels": 70,
+      "category": "factuality",
+      "featured": false,
+      "topModels": [
+        { "name": "GPT-5.2", "percentage": 76, "rank": 1 },
+        { "name": "Gemini 2.5 Pro", "percentage": 74, "rank": 2 },
+        { "name": "Llama 3 - Modelo de Lenguaje Basado", "percentage": 71, "rank": 3 }
+      ],
+      "totalSubmissions": 32
+    },
+    {
+      "id": 19,
+      "title": "SimpleQA Verificado",
+      "creator": "Google DeepMind",
+      "description": "Un benchmark de veracidad confiable para medir conocimiento paramétrico.",
+      "type": "Investigación",
+      "tasks": 1,
+      "totalModels": 44,
+      "category": "factuality",
+      "featured": false,
+      "topModels": []
+    },
+    {
+      "id": 20,
+      "title": "MGSM Bengalí",
+      "creator": "Open Benchmarks",
+      "description": "MGSM evalúa las habilidades de razonamiento multilingüe de los grandes modelos de lenguaje traduciendo manualmente 250 problemas matemáticos de nivel escolar del conjunto de datos GSM8K a diez lenguas tipológicamente diversas.",
+      "type": "Investigación",
+      "tasks": 1,
+      "totalModels": 45,
+      "category": "math",
+      "featured": false,
+      "topModels": [
+        { "name": "Claude Opus 4", "score": 25, "rank": 1 },
+        { "name": "GPT-5", "score": 23, "rank": 2 },
+        { "name": "Gemini 2.5 Pro Preview", "score": 21, "rank": 3 }
+      ]
+    },
+    {
+      "id": 21,
+      "title": "AIME 2025",
+      "creator": "Open Benchmarks",
+      "description": "El AIME es una competencia de matemáticas para los mejores estudiantes de AMC, con problemas desafiantes de respuesta entera en álgebra, geometría y teoría de números.",
+      "type": "Investigación",
+      "tasks": 1,
+      "totalModels": 46,
+      "category": "math",
+      "featured": false,
+      "topModels": [
+        { "name": "Gemini 3 Pro Preview", "score": 12, "rank": 1 },
+        { "name": "Grok 4", "score": 11, "rank": 2 },
+        { "name": "GPT-5", "score": 10, "rank": 3 }
+      ]
+    },
+    {
+      "id": 22,
+      "title": "MATH-500",
+      "creator": "Open Benchmarks",
+      "description": "Un benchmark para medir capacidades de resolución de problemas matemáticos",
+      "type": "Investigación",
+      "tasks": 1,
+      "totalModels": 51,
+      "category": "math",
+      "featured": false,
+      "topModels": [
+        { "name": "GPT-5", "score": 9, "rank": 1 },
+        { "name": "o4 mini", "score": 8, "rank": 2 },
+        { "name": "Gemini 3 Pro Preview", "score": 7, "rank": 3 }
+      ]
+    }
+  ]
+}

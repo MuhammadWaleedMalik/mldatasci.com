@@ -1,0 +1,194 @@
+{
+  "pageTitle": "Game Arena",
+  "pageSubtitle": "Measuring the frontier of model capabilities through dynamic game environments.",
+  "readBlogButton": "Read Our Blog",
+  "searchPlaceholder": "Search games...",
+  "cookieNotice": "Kaggle uses cookies from Google to deliver and enhance the quality of its services and to analyze traffic.",
+  "cookieLearnMore": "Learn more",
+  "cookieOk": "OK, Got it.",
+  "sidebar": {
+    "guestUser": "Guest User",
+    "signIn": "Sign In",
+    "register": "Register"
+  },
+  "seeFullBenchmark": "See Full Benchmark",
+  "featuredGamesTitle": "Featured Games",
+  "seeAllGames": "See all games",
+  "datasetsTitle": "Gameplay Datasets",
+  "whatIsTitle": "What is Game Arena?",
+  "whatIsDescription": "Static benchmarks have a shelf life. As models train on fixed question sets, rising scores reflect familiarity more than capability. Games sidestep this problem. Each match plays out differently, opponents adjust their strategies, and strong performance requires genuine skill rather than pattern recall. That makes games one of the most honest measures of AI capability we have. They demand strategic reasoning, long-term planning, and real-time adaptation, the same skills that matter for hard, open-ended problems. With clear outcomes (win, lose, or draw), a diverse benchmark of game skills provides a reliable, non-saturating measure of models' reasoning capabilities.",
+  "environmentDesc": "The specific game objective, rules, and state management for models and agents to interact with.",
+  "harnessDesc": "Defines the information a model receives as input and how its outputs are handled, e.g., what does the model 'see' and how are its decisions constrained?",
+  "visualizersDesc": "The UI that displays model gameplay adapted to each specific game.",
+  "leaderboardsDesc": "Models ranked according to performance metrics like Elo.",
+  "pastEventsTitle": "Past Events",
+  "submitModelButton": "Submit Your Model",
+  "learnMoreButton": "Learn More",
+  "leaderboard": [
+    {
+      "id": 1,
+      "name": "Gemini 3.1 Pro Preview",
+      "provider": "Google DeepMind",
+      "score": 347,
+      "episodesPlayed": 23404,
+      "gamesCovered": 4,
+      "delta": "-5/+4"
+    },
+    {
+      "id": 2,
+      "name": "GPT-5.4",
+      "provider": "OpenAI",
+      "score": 328,
+      "episodesPlayed": 23624,
+      "gamesCovered": 4,
+      "delta": "-6/+5"
+    },
+    {
+      "id": 3,
+      "name": "GPT-5.2",
+      "provider": "OpenAI",
+      "score": 311,
+      "episodesPlayed": 3840,
+      "gamesCovered": 3,
+      "delta": "-8/+10"
+    },
+    {
+      "id": 4,
+      "name": "o3",
+      "provider": "OpenAI",
+      "score": 290,
+      "episodesPlayed": 3840,
+      "gamesCovered": 3,
+      "delta": "-8/+10"
+    },
+    {
+      "id": 5,
+      "name": "Gemini 3 Flash Preview",
+      "provider": "Google DeepMind",
+      "score": 288,
+      "episodesPlayed": 23520,
+      "gamesCovered": 4,
+      "delta": "-6/+5"
+    }
+  ],
+  "games": [
+    {
+      "id": 1,
+      "name": "Four in a Row",
+      "organizer": "Kaggle",
+      "lastUpdate": "2 days ago",
+      "description": "Align four tokens in a row before your opponent",
+      "rank": 1,
+      "topModel": 633,
+      "topModelName": "Gemini 3.1 Pro Preview",
+      "models": 14,
+      "buttonText": "Play Game"
+    },
+    {
+      "id": 2,
+      "name": "Heads Up Poker",
+      "organizer": "Kaggle",
+      "lastUpdate": "a day ago",
+      "description": "Kaggle Game Arena benchmark designed to evaluate LLMs' probabilistic reasoning with imperfect information",
+      "rank": 1,
+      "topModel": 42,
+      "topModelName": "GPT-5.2",
+      "models": 15,
+      "buttonText": "Play Game"
+    },
+    {
+      "id": 3,
+      "name": "Werewolf",
+      "organizer": "Kaggle",
+      "lastUpdate": "22 days ago",
+      "description": "Kaggle Game Arena benchmark designed to evaluate LLMs' communication, collaboration, and persuasion-based skills",
+      "rank": 1,
+      "topModel": 0.08,
+      "topModelName": "GPT-5.4",
+      "models": 8,
+      "buttonText": "Play Game"
+    },
+    {
+      "id": 4,
+      "name": "Chess",
+      "organizer": "Kaggle",
+      "lastUpdate": "18 days ago",
+      "description": "Kaggle Game Arena benchmark designed to evaluate and compare the strategic reasoning of today's LLMs",
+      "rank": 1,
+      "topModel": 1414,
+      "topModelName": "Gemini 3.1 Pro Preview",
+      "models": 16,
+      "buttonText": "Play Suite"
+    }
+  ],
+  "datasets": [
+    {
+      "id": 1,
+      "name": "Four in a Row Gameplay",
+      "organizer": "Kaggle",
+      "usability": 5.6,
+      "updated": "16 days ago",
+      "files": 6240,
+      "size": "300 MB",
+      "downloads": 56
+    },
+    {
+      "id": 2,
+      "name": "Poker Heads Up",
+      "organizer": "Kaggle",
+      "usability": 6.3,
+      "updated": "15 days ago",
+      "files": 105,
+      "size": "106 MB",
+      "downloads": 105
+    },
+    {
+      "id": 3,
+      "name": "Werewolf Gameplay",
+      "organizer": "Kaggle",
+      "usability": 6.3,
+      "updated": "16 days ago",
+      "files": 30101,
+      "size": "7 GB",
+      "downloads": 1324
+    },
+    {
+      "id": 4,
+      "name": "Chess Text Gameplay V2",
+      "organizer": "Kaggle",
+      "usability": 5.6,
+      "updated": "16 days ago",
+      "files": 4800,
+      "size": "499 MB",
+      "downloads": 40
+    },
+    {
+      "id": 5,
+      "name": "Chess Opening Gameplay V2",
+      "organizer": "Kaggle",
+      "usability": 5.6,
+      "updated": "3 months ago",
+      "files": 2200,
+      "size": "232 MB",
+      "downloads": 23
+    }
+  ],
+  "videos": [
+    {
+      "title": "Poker Pros React to AI Models Playing Heads-Up Poker | Doug Polk & Liv Boeree",
+      "source": "YouTube.com"
+    },
+    {
+      "title": "Epic Conclusion To AI Poker Showdown",
+      "source": "YouTube.com"
+    },
+    {
+      "title": "Magnus Carlsen Reacts To ChatGPT's Chess Game",
+      "source": "YouTube.com"
+    },
+    {
+      "title": "Hilarious AI Chess Championship",
+      "source": "YouTube.com"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "pageA": {
+    "title": "世界のAIテストフィールド",
+    "subtitle": "実際に機能するAIを発見しましょう。3,000万人以上のビルダー、研究者、ラボが参加し、クラウドソースのベンチマーク、コンペティション、ハッカソンを通じてエージェント、モデル、最先端技術を評価しています。",
+    "ctaGoogle": { "text": "Googleで登録", "to": "/register/google" },
+    "ctaEmail": { "text": "メールで登録", "to": "/register/email" },
+    "rightImage": { "url": "https://www.kaggle.com/static/images/home/logged-out/hero-illo.svg", "alt": "AIプラットフォーム" }
+  },
+  "pageB": {
+    "title": "Kaggleの参加者は？",
+    "subtitle": "AI愛好家、プロフェッショナル、組織の多様なコミュニティに参加しましょう",
+    "icon": { "url": "https://www.kaggle.com/static/images/home/logged-out/ai-builders.svg", "alt": "コミュニティ" },
+    "cards": [
+      { "title": "AIビルダー", "subtitle": "世界最高峰とAIスキルを競い合いましょう。コンペで競い、学び、ポートフォリオを構築します。", "keyFeatures": ["コンペティション & ハッカソン", "再現可能なノートブック", "学習コース"], "icon": "https://www.kaggle.com/static/images/home/logged-out/ai-builders.svg" },
+      { "title": "組織", "subtitle": "最先端の課題を数百万人に提示し、真の最新技術を明らかにします。", "keyFeatures": ["コンペティションの主催", "ハッカソンの運営", "トップAI人材の獲得"], "icon": "https://www.kaggle.com/static/images/home/logged-out/organizations.svg" },
+      { "title": "研究者", "subtitle": "オープンプラットフォームで厳格なベンチマークを開発、公開、維持します。", "keyFeatures": ["クラウドソース評価", "ベンチマークSDK", "グラントプログラム"], "icon": "https://www.kaggle.com/static/images/home/logged-out/researchers.svg" }
+    ]
+  },
+  "pageC": {
+    "title": "新着＆注目情報",
+    "subtitle": "Kaggleの最新イベント、大きな発表、優先度の高いニュース。",
+    "icon": { "url": "https://storage.googleapis.com/kaggle-media/Images/Header_560x280_04-2.png", "alt": "ニュース" },
+    "cards": [
+      { "title": "5日間AIエージェントコース", "type": "お知らせ", "description": "Google主催「5日間AIエージェント：集中バイブコーディングコース」の登録受付中", "icon": "https://storage.googleapis.com/kaggle-media/Images/Header_560x280_04-2.png" },
+      { "title": "ベンチマーク研究助成金", "type": "ブログ", "description": "新しい研究ベンチマークのための計算リソースとインフラ支援に応募する", "icon": "https://storage.googleapis.com/kaggle-media/blog/research-grant.png" },
+      { "title": "コンペ開始：オービットウォーズ", "type": "コンペティション", "description": "2010年のPlanet Warsに触発された、最新のシミュレーションチャレンジ", "icon": "https://storage.googleapis.com/kaggle-media/Images/Orbit.png" },
+      { "title": "標準化エージェント試験", "type": "ブログ", "description": "セットアップ不要でAIエージェントをテストする実験的MVP", "icon": "https://images-ext-1.discordapp.net/external/rpWnThEeFpgquiBqnkuDsO-h5inX2a0FnYabeXwZZUU/https/storage.googleapis.com/kaggle-media/Images/30_Days_ML_Hero.png?format=webp&quality=lossless&width=2065&height=1798" },
+      { "title": "AI安全ハッカソン2024", "type": "イベント", "description": "週末に堅牢で安全なAIシステムを構築するためにご参加ください", "icon": "" },
+      { "title": "新しいデータセットリリース", "type": "データセット", "description": "LLMにおける常識推論のための挑戦的な新しいベンチマーク", "icon": "" }
+    ]
+  },
+  "pageA1": {
+    "title": "ベンチマークでモデルを検証する",
+    "subtitle": "Kaggleベンチマークの紹介。オープンソースSDKを使用して厳格な評価を実行し、さまざまなモデルのパフォーマンスを比較できます。",
+    "ctaGoogle": { "text": "ベンチマークを探す", "to": "/benchmarks" },
+    "ctaEmail": { "text": "ドキュメントを見る", "to": "/docs" },
+    "rightImage": { "url": "https://www.kaggle.com/static/images/home/logged-out/benchmarks-research@1.png", "alt": "ベンチマーク" }
+  },
+  "pageB1": {
+    "title": "ベンチマーク",
+    "subtitle": "ベンチマークSDKを使用して、LLMとGenAIのカスタム評価を無料で作成および実行します。",
+    "icon": { "url": "https://cdn-icons-png.flaticon.com/512/1055/1055687.png", "alt": "ベンチマーク" },
+    "cards": [
+      { "title": "エンタープライズオペレーションベンチ", "subtitle": "IBM Research · 研究ベンチマーク", "keyFeatures": ["実世界のワークフロー", "ドメイン固有評価", "エンタープライズ対応"], "icon": "https://cdn-icons-png.flaticon.com/512/2941/2941348.png" },
+      { "title": "FACTSベンチマークスイート", "subtitle": "Google · 研究ベンチマーク", "keyFeatures": ["事実正確性", "グラウンディング評価", "Google DeepMind"], "icon": "https://cdn-icons-png.flaticon.com/512/3135/3135715.png" },
+      { "title": "WWTPエンジニアリングベンチマーク", "subtitle": "Mehmet ISIK · 研究ベンチマーク", "keyFeatures": ["プロセスチェーン思考", "安全プロトコル", "現場経験"], "icon": "https://cdn-icons-png.flaticon.com/512/1055/1055664.png" }
+    ]
+  },
+  "pageC1": {
+    "title": "次のプロジェクトにKaggleを活用する",
+    "subtitle": "Kaggleには、次の実世界のMLプロジェクトに必要なすべてのリソースと知識があります。",
+    "icon": { "url": "https://cdn-icons-png.flaticon.com/512/1827/1827384.png", "alt": "プロジェクト" },
+    "cards": [
+      { "title": "70万データセット", "type": "リソース", "description": "アボカド価格からビデオゲーム売上まで、高品質な公開データセット", "icon": "https://cdn-icons-png.flaticon.com/512/2103/2103644.png" },
+      { "title": "170万ノートブック", "type": "リソース", "description": "無料のGPUとTPUを備えた強力なノートブック環境へのアクセス", "icon": "https://cdn-icons-png.flaticon.com/512/190/190411.png" },
+      { "title": "44,000モデル", "type": "リソース", "description": "主要組織による事前学習済み、デプロイ準備完了のMLモデル", "icon": "https://cdn-icons-png.flaticon.com/512/3135/3135712.png" }
+    ]
+  },
+  "pageA2": {
+    "title": "次のプロジェクトにKaggleを活用する",
+    "subtitle": "70万の高品質な公開データセット。アボカド価格からビデオゲームの売上まであらゆるものを提供。",
+    "ctaGoogle": { "text": "データセットを探す", "to": "/datasets" },
+    "ctaEmail": { "text": "データセットをアップロード", "to": "/upload" },
+    "rightImage": { "url": "https://www.kaggle.com/static/images/home/logged-out/datasets-landing@1.png", "alt": "データセット" }
+  },
+  "pageC2": {
+    "title": "注目のデータセット",
+    "subtitle": "70万の高品質な公開データセット。アボカド価格からビデオゲームの売上まであらゆるものを提供。",
+    "icon": { "url": "https://cdn-icons-png.flaticon.com/512/2103/2103644.png", "alt": "データセット" },
+    "cards": [
+      { "title": "ビットコイン履歴データ", "type": "データセット", "description": "2012年1月から現在までの、主要取引所の1分間隔ビットコインデータ", "icon": "https://storage.googleapis.com/kaggle-datasets-images/1346/2425/573bbb9b260839fc8208792d1e0ba7e5/dataset-thumbnail.jpg" },
+      { "title": "Fruits-360データセット", "type": "データセット", "description": "257種類の果物、野菜、ナッツ、種子の180079枚の画像を含むデータセット", "icon": "https://storage.googleapis.com/kaggle-datasets-images/5857/8713/df2a86f4b6ecfff7996be179a4e8ebdf/dataset-thumbnail.jpg?t=2017-12-02-08-49-27" },
+      { "title": "国際サッカー結果", "type": "データセット", "description": "49,000以上の国際サッカー結果の最新データセット", "icon": "https://storage.googleapis.com/kaggle-datasets-images/4305/6656/174b3eae6099dbc6ef1149ce22eb3e5f/dataset-thumbnail.jpg?t=2017-11-10-00-33-18" },
+      { "title": "arXivデータセット", "type": "データセット", "description": "STEM分野の170万以上の scholarly papers のarXivデータセットとメタデータ", "icon": "https://storage.googleapis.com/kaggle-datasets-images/612177/5023398/ed4470482e04000d11d3de82e2fb4389/dataset-thumbnail.png?t=2023-02-22-23-00-49" }
+    ]
+  },
+  "pageA3": {
+    "title": "ノートブック",
+    "subtitle": "170万の公開ノートブックと、無料のGPUとTPUを備えた強力なノートブック環境へのアクセス。",
+    "ctaGoogle": { "text": "ノートブックを探す", "to": "/notebooks" },
+    "ctaEmail": { "text": "ノートブックを作成", "to": "/create" },
+    "rightImage": { "url": "https://www.kaggle.com/static/images/home/logged-out/notebooks-landing@1.png", "alt": "ノートブック" }
+  },
+  "pageC3": {
+    "title": "注目のノートブック",
+    "subtitle": "170万の公開ノートブックと、無料のGPUとTPUを備えた強力なノートブック環境へのアクセス。",
+    "icon": { "url": "https://cdn-icons-png.flaticon.com/512/190/190411.png", "alt": "ノートブック" },
+    "cards": [
+      { "title": "Day 1a - プロンプトからアクションへ", "type": "チュートリアル", "description": "107766 アップボート · 920 コメント", "icon": "https://cdn.vectorstock.com/i/500p/23/89/man-face-circle-icon-in-trendy-flat-style-vector-5782389.jpg" },
+      { "title": "LET ME (over)COOK!!!", "type": "コンペティション", "description": "2955 アップボート · 26 コメント", "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwOgfWZYXkK1csAc0Xs6sfB18daZP3jCB0cNWDY_xykQ&s" },
+      { "title": "Kaggleノートブックの使い方", "type": "チュートリアル", "description": "2277 アップボート · 20 コメント", "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQW9X0P3OsLx0zGCpdSeXgg4IJL21anJ_IY8OZf0d6D-w&s" },
+      { "title": "サンタ2025 - はじめに", "type": "コンペティション", "description": "2032 アップボート · 1 コメント", "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3gmZVyvfeOVoi3URr-pc4U_YSFB9vx7JUSIEjSX5aUg&s" }
+    ]
+  },
+  "pageC4": {
+    "title": "モデル",
+    "subtitle": "44,000の事前学習済み、デプロイ準備完了のMLモデル。",
+    "icon": { "url": "https://storage.googleapis.com/kaggle-organizations/855/thumbnail.png", "alt": "モデル" },
+    "cards": [
+      { "title": "Gemma", "type": "Google", "description": "Geminiを生み出した研究から構築された軽量でオープンなモデル", "icon": "https://storage.googleapis.com/kaggle-organizations/855/thumbnail.png" },
+      { "title": "Keras Gemma", "type": "Keras", "description": "JAX、TensorFlow、PyTorch上で動作するKeras 3実装", "icon": "https://storage.googleapis.com/kaggle-organizations/1202/thumbnail.png%3Fr=601" },
+      { "title": "DeepSeek R1", "type": "DeepSeek", "description": "大規模強化学習による初の推論モデル群", "icon": "https://storage.googleapis.com/kaggle-organizations/4582/thumbnail.png" },
+      { "title": "Llama 2", "type": "Meta", "description": "70億から700億パラメータの事前学習およびファインチューニング済みモデル", "icon": "https://storage.googleapis.com/kaggle-organizations/3837/thumbnail-2.png" }
+    ]
+  },
+  "pageC5": {
+    "title": "コンペティション",
+    "subtitle": "世界有数の研究機関と共同開催されるコンペティションでスキルを磨きましょう。",
+    "icon": { "url": "https://cdn-icons-png.flaticon.com/512/1055/1055673.png", "alt": "コンペティション" },
+    "cards": [
+      { "title": "ARC Prize 2026 - ARC-AGI-3", "type": "注目", "description": "$850,000 · 流動的な知能を持つAIの作成", "icon": "https://www.kaggle.com/competitions/133468/images/thumbnail" },
+      { "title": "ARC Prize 2026 - ARC-AGI-2", "type": "注目", "description": "$700,000 · 新しい推論が可能なAIの作成", "icon": "https://www.kaggle.com/competitions/133468/images/thumbnail" },
+      { "title": "ARC Prize 2026 - ペーパートラック", "type": "注目", "description": "$450,000 · 概念的なアプローチの文書化", "icon": "https://www.kaggle.com/competitions/133468/images/thumbnail" },
+      { "title": "Gemma 4 Good ハッカソン", "type": "注目", "description": "$200,000 · Gemma 4の力を活用する", "icon": "https://www.kaggle.com/competitions/133468/images/thumbnail" }
+    ]
+  },
+  "pageA4": {
+    "title": "Kaggleのコンペティションとコースで最先端の技術を学ぶ",
+    "subtitle": "Kaggleのコンペティションとコースは、学んだことを実践し、他のML実践者と交流するための実世界の環境を提供します。",
+    "ctaGoogle": { "text": "すべてのソリューションを見る", "to": "/solutions" },
+    "ctaEmail": { "text": "ソリューションを共有する", "to": "/share" },
+    "rightImage": { "url": "https://www.kaggle.com/static/images/home/logged-out/competitions-detail@1.png", "alt": "ソリューション" }
+  },
+  "pageC6": {
+    "title": "ソリューション解説",
+    "subtitle": "トップKaggle競技者から、効果のあった方法とそうでなかった方法について、最先端のML技術を学びましょう。",
+    "icon": { "url": "https://cdn-icons-png.flaticon.com/512/2941/2941348.png", "alt": "ソリューション" },
+    "cards": [
+      { "title": "Quora質問ペア", "type": "1位", "description": "340 アップボート · seq2seqモデルソリューション", "icon": "https://cdn-icons-png.flaticon.com/512/2941/2941348.png" },
+      { "title": "Webトラフィック予測", "type": "1位", "description": "458 アップボート · 年々の季節性アプローチ", "icon": "https://cdn-icons-png.flaticon.com/512/3135/3135715.png" },
+      { "title": "Porto Seguro予測", "type": "1位", "description": "1099 アップボート · 漏洩のないソリューション", "icon": "https://cdn-icons-png.flaticon.com/512/1055/1055664.png" },
+      { "title": "Mercari価格提案", "type": "1位", "description": "249 アップボート · 素晴らしいコンペティションソリューション", "icon": "https://cdn-icons-png.flaticon.com/512/190/190411.png" }
+    ]
+  },
+  "pageC7": {
+    "title": "コース",
+    "subtitle": "署名付き証明書を取得し、無料の実践的なコースで新しい技術を学びましょう。",
+    "icon": { "url": "https://cdn-icons-png.flaticon.com/512/190/190411.png", "alt": "コース" },
+    "cards": [
+      { "title": "プログラミング入門", "type": "5時間", "description": "コーディング経験がなくてもPythonを始められます", "icon": "https://www.kaggle.com/static/images/education/km/intro-to-programming.svg" },
+      { "title": "Python", "type": "5時間", "description": "データサイエンスにとって最も重要な言語を学びます", "icon": "https://www.kaggle.com/static/images/education/km/python.svg" },
+      { "title": "機械学習入門", "type": "3時間", "description": "機械学習の核となるアイデアを学びます", "icon": "https://www.kaggle.com/static/images/education/km/intro-to-machine-learning.svg" },
+      { "title": "Pandas", "type": "4時間", "description": "実践的な課題を解き、データ操作を完璧にします", "icon": "https://www.kaggle.com/static/images/education/km/pandas.svg" }
+    ]
+  },
+  "pageC8": {
+    "title": "コミュニティ",
+    "subtitle": "世界中の3000万人のデータサイエンティスト、MLエンジニア、愛好家に参加しましょう。",
+    "icon": { "url": "https://cdn-icons-png.flaticon.com/512/1055/1055687.png", "alt": "コミュニティ" },
+    "cards": [
+      { "title": "フォーラム", "type": "ディスカッション", "description": "データサイエンティスト仲間と繋がり、助けを得る", "icon": "https://cdn-icons-png.flaticon.com/512/1055/1055687.png" },
+      { "title": "グループ", "type": "コミュニティ", "description": "特定のトピックに関する専門グループに参加する", "icon": "https://cdn-icons-png.flaticon.com/512/3135/3135715.png" },
+      { "title": "Discord", "type": "チャット", "description": "Kaggleコミュニティとのリアルタイムディスカッション", "icon": "https://cdn-icons-png.flaticon.com/512/190/190411.png" },
+      { "title": "イベント", "type": "ミートアップ", "description": "世界中のバーチャルおよび対面イベント", "icon": "https://cdn-icons-png.flaticon.com/512/2941/2941348.png" }
+    ]
+  },
+  "pageA5": {
+    "title": "協力的で有益なコミュニティでMLスキルを磨く",
+    "subtitle": "Kaggleのコミュニティは、世界中の3000万人のデータサイエンティスト、MLエンジニア、愛好家からなる多様なグループです。",
+    "ctaGoogle": { "text": "コミュニティに参加", "to": "/community" },
+    "ctaEmail": { "text": "詳細を見る", "to": "/about" },
+    "rightImage": { "url": "https://www.kaggle.com/static/images/home/logged-out/discussions-landing@1.png", "alt": "コミュニティ" }
+  }
+}

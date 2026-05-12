@@ -1,0 +1,25 @@
+{
+  "product": "Producto",
+  "resources": "Recursos",
+  "company": "Empresa",
+  "links": {
+    "competitions": "Competiciones",
+    "hackathons": "Hackatones",
+    "benchmarks": "Benchmarks",
+    "datasets": "Datasets",
+    "notebooks": "Cuadernos",
+    "documentation": "Documentación",
+    "blog": "Blog",
+    "hostCompetition": "Organizar Competición",
+    "apis": "APIs",
+    "community": "Guía de la Comunidad",
+    "team": "Equipo",
+    "contact": "Contáctanos",
+    "terms": "Términos",
+    "privacy": "Privacidad"
+  },
+  "buttons": {
+    "learnMore": "Aprender más",
+    "ok": "Entendido"
+  }
+}

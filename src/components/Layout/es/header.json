@@ -1,0 +1,12 @@
+{
+  "logoAlt": "Logo de MLDataSci",
+  "nav": {
+    "login": "Iniciar sesión",
+    "signup": "Registrarse",
+    "logout": "Cerrar sesión"
+  },
+  "languageSelector": {
+    "heading": "Idiomas",
+    "changeLanguageLabel": "Cambiar idioma"
+  }
+}

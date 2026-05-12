@@ -1,0 +1,164 @@
+{
+  "pageA": {
+    "title": "El Campo de Pruebas de IA del Mundo",
+    "subtitle": "Descubre lo que realmente funciona en IA. Únete a más de 30 millones de creadores, investigadores y laboratorios que evalúan agentes, modelos y tecnología de vanguardia a través de benchmarks colaborativos, competiciones y hackathones.",
+    "ctaGoogle": { "text": "Registrarse con Google", "to": "/register/google" },
+    "ctaEmail": { "text": "Registrarse con Email", "to": "/register/email" },
+    "rightImage": { "url": "https://www.kaggle.com/static/images/home/logged-out/hero-illo.svg", "alt": "Plataforma de IA" }
+  },
+  "pageB": {
+    "title": "¿Quién está en Kaggle?",
+    "subtitle": "Únete a una comunidad diversa de entusiastas de IA, profesionales y organizaciones",
+    "icon": { "url": "https://www.kaggle.com/static/images/home/logged-out/ai-builders.svg", "alt": "Comunidad" },
+    "cards": [
+      { "title": "Creadores de IA", "subtitle": "Pon a prueba tus habilidades de IA contra los mejores del mundo. Compite, aprende y construye un portafolio.", "keyFeatures": ["Competiciones y hackathones", "Cuadernos reproducibles", "Cursos de aprendizaje"], "icon": "https://www.kaggle.com/static/images/home/logged-out/ai-builders.svg" },
+      { "title": "Organizaciones", "subtitle": "Presenta desafíos de vanguardia a millones para revelar el verdadero estado del arte.", "keyFeatures": ["Organizar competiciones", "Ejecutar hackathones", "Encontrar los mejores talentos de IA"], "icon": "https://www.kaggle.com/static/images/home/logged-out/organizations.svg" },
+      { "title": "Investigadores", "subtitle": "Desarrolla, publica y mantiene benchmarks rigurosos en una plataforma abierta.", "keyFeatures": ["Evaluaciones colaborativas", "SDK de benchmarks", "Programa de becas"], "icon": "https://www.kaggle.com/static/images/home/logged-out/researchers.svg" }
+    ]
+  },
+  "pageC": {
+    "title": "Nuevo y Emocionante",
+    "subtitle": "Los últimos eventos, grandes anuncios y noticias de alta prioridad en Kaggle.",
+    "icon": { "url": "https://storage.googleapis.com/kaggle-media/Images/Header_560x280_04-2.png", "alt": "Noticias" },
+    "cards": [
+      { "title": "Curso de Agentes IA de 5 Días", "type": "Anuncio", "description": "La inscripción ya está abierta para el curso 'Agentes IA de 5 Días: Vibecoding Intensivo con Google'", "icon": "https://storage.googleapis.com/kaggle-media/Images/Header_560x280_04-2.png" },
+      { "title": "Becas de Investigación en Benchmarks", "type": "Blog", "description": "Solicita soporte de computación e infraestructura para nuevos benchmarks de investigación", "icon": "https://storage.googleapis.com/kaggle-media/blog/research-grant.png" },
+      { "title": "Lanzamiento de Competición: Orbit Wars", "type": "Competición", "description": "Inspirado en Planet Wars de 2010, nuestro nuevo desafío de simulación", "icon": "https://storage.googleapis.com/kaggle-media/Images/Orbit.png" },
+      { "title": "Exámenes Estandarizados de Agentes", "type": "Blog", "description": "Un MVP experimental para probar tus agentes de IA sin configuración", "icon": "https://images-ext-1.discordapp.net/external/rpWnThEeFpgquiBqnkuDsO-h5inX2a0FnYabeXwZZUU/https/storage.googleapis.com/kaggle-media/Images/30_Days_ML_Hero.png?format=webp&quality=lossless&width=2065&height=1798" },
+      { "title": "Hackathon de Seguridad IA 2024", "type": "Evento", "description": "Únete a nosotros para un fin de semana construyendo sistemas de IA robustos y seguros", "icon": "" },
+      { "title": "Nuevo Lanzamiento de Dataset", "type": "Dataset", "description": "Un nuevo benchmark desafiante para el razonamiento de sentido común en LLMs", "icon": "" }
+    ]
+  },
+  "pageA1": {
+    "title": "Valida tus modelos con Benchmarks",
+    "subtitle": "Presentamos Kaggle Benchmarks. Utiliza nuestro SDK de código abierto para realizar evaluaciones rigurosas y ver cómo se comparan los diferentes modelos.",
+    "ctaGoogle": { "text": "Explorar Benchmarks", "to": "/benchmarks" },
+    "ctaEmail": { "text": "Ver Documentación", "to": "/docs" },
+    "rightImage": { "url": "https://www.kaggle.com/static/images/home/logged-out/benchmarks-research@1.png", "alt": "Benchmarks" }
+  },
+  "pageB1": {
+    "title": "Benchmarks",
+    "subtitle": "Crea y ejecuta evaluaciones personalizadas para LLM y GenAI sin costo alguno con nuestro SDK de Benchmarks.",
+    "icon": { "url": "https://cdn-icons-png.flaticon.com/512/1055/1055687.png", "alt": "Benchmarks" },
+    "cards": [
+      { "title": "Bench de Operaciones Empresariales", "subtitle": "IBM Research · Benchmark de Investigación", "keyFeatures": ["Flujos de trabajo reales", "Evaluación específica de dominio", "Listo para empresas"], "icon": "https://cdn-icons-png.flaticon.com/512/2941/2941348.png" },
+      { "title": "Suite de Benchmarks FACTS", "subtitle": "Google · Benchmark de Investigación", "keyFeatures": ["Precisión fáctica", "Evaluación de fundamentos", "Google DeepMind"], "icon": "https://cdn-icons-png.flaticon.com/512/3135/3135715.png" },
+      { "title": "Benchmark de Ingeniería WWTP", "subtitle": "Mehmet ISIK · Benchmark de Investigación", "keyFeatures": ["Pensamiento de cadena de procesos", "Protocolos de seguridad", "Experiencia de campo"], "icon": "https://cdn-icons-png.flaticon.com/512/1055/1055664.png" }
+    ]
+  },
+  "pageC1": {
+    "title": "Aborda tu próximo proyecto con Kaggle",
+    "subtitle": "En Kaggle encontrarás todos los recursos y conocimientos necesarios para tu próximo proyecto de ML del mundo real.",
+    "icon": { "url": "https://cdn-icons-png.flaticon.com/512/1827/1827384.png", "alt": "Proyectos" },
+    "cards": [
+      { "title": "700K Datasets", "type": "Recursos", "description": "Conjuntos de datos públicos de alta calidad, desde precios de aguacates hasta ventas de videojuegos", "icon": "https://cdn-icons-png.flaticon.com/512/2103/2103644.png" },
+      { "title": "1.7M Cuadernos", "type": "Recursos", "description": "Acceso a un potente entorno de cuadernos con GPUs y TPUs sin costo", "icon": "https://cdn-icons-png.flaticon.com/512/190/190411.png" },
+      { "title": "44,000 Modelos", "type": "Recursos", "description": "Modelos de ML pre-entrenados y listos para desplegar de organizaciones líderes", "icon": "https://cdn-icons-png.flaticon.com/512/3135/3135712.png" }
+    ]
+  },
+  "pageA2": {
+    "title": "Aborda tu próximo proyecto con Kaggle",
+    "subtitle": "700K conjuntos de datos públicos de alta calidad. Desde precios de aguacates hasta ventas de videojuegos.",
+    "ctaGoogle": { "text": "Explorar Datasets", "to": "/datasets" },
+    "ctaEmail": { "text": "Subir Dataset", "to": "/upload" },
+    "rightImage": { "url": "https://www.kaggle.com/static/images/home/logged-out/datasets-landing@1.png", "alt": "Datasets" }
+  },
+  "pageC2": {
+    "title": "Datasets Destacados",
+    "subtitle": "700K conjuntos de datos públicos de alta calidad. Desde precios de aguacates hasta ventas de videojuegos.",
+    "icon": { "url": "https://cdn-icons-png.flaticon.com/512/2103/2103644.png", "alt": "Datasets" },
+    "cards": [
+      { "title": "Datos Históricos de Bitcoin", "type": "Dataset", "description": "Datos de Bitcoin en intervalos de 1 minuto de exchanges seleccionados, Ene 2012 a Presente", "icon": "https://storage.googleapis.com/kaggle-datasets-images/1346/2425/573bbb9b260839fc8208792d1e0ba7e5/dataset-thumbnail.jpg" },
+      { "title": "Dataset Fruits-360", "type": "Dataset", "description": "Un dataset con 180079 imágenes de 257 frutas, verduras, nueces y semillas", "icon": "https://storage.googleapis.com/kaggle-datasets-images/5857/8713/df2a86f4b6ecfff7996be179a4e8ebdf/dataset-thumbnail.jpg?t=2017-12-02-08-49-27" },
+      { "title": "Resultados de fútbol internacional", "type": "Dataset", "description": "Un dataset actualizado de más de 49,000 resultados de fútbol internacional", "icon": "https://storage.googleapis.com/kaggle-datasets-images/4305/6656/174b3eae6099dbc6ef1149ce22eb3e5f/dataset-thumbnail.jpg?t=2017-11-10-00-33-18" },
+      { "title": "Dataset arXiv", "type": "Dataset", "description": "Dataset de arXiv y metadatos de más de 1.7M de artículos académicos en STEM", "icon": "https://storage.googleapis.com/kaggle-datasets-images/612177/5023398/ed4470482e04000d11d3de82e2fb4389/dataset-thumbnail.png?t=2023-02-22-23-00-49" }
+    ]
+  },
+  "pageA3": {
+    "title": "Cuadernos",
+    "subtitle": "1.7M de cuadernos públicos y acceso a un potente entorno de cuadernos con GPUs y TPUs sin costo.",
+    "ctaGoogle": { "text": "Explorar Cuadernos", "to": "/notebooks" },
+    "ctaEmail": { "text": "Crear Cuaderno", "to": "/create" },
+    "rightImage": { "url": "https://www.kaggle.com/static/images/home/logged-out/notebooks-landing@1.png", "alt": "Cuadernos" }
+  },
+  "pageC3": {
+    "title": "Cuadernos Destacados",
+    "subtitle": "1.7M de cuadernos públicos y acceso a un potente entorno de cuadernos con GPUs y TPUs sin costo.",
+    "icon": { "url": "https://cdn-icons-png.flaticon.com/512/190/190411.png", "alt": "Cuadernos" },
+    "cards": [
+      { "title": "Día 1a - De Prompt a Acción", "type": "Tutorial", "description": "107766 votos positivos · 920 comentarios", "icon": "https://cdn.vectorstock.com/i/500p/23/89/man-face-circle-icon-in-trendy-flat-style-vector-5782389.jpg" },
+      { "title": "DÉJAME (sobre)COCINAR!!!", "type": "Competición", "description": "2955 votos positivos · 26 comentarios", "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwOgfWZYXkK1csAc0Xs6sfB18daZP3jCB0cNWDY_xykQ&s" },
+      { "title": "Cómo usar Cuadernos de Kaggle", "type": "Tutorial", "description": "2277 votos positivos · 20 comentarios", "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQW9X0P3OsLx0zGCpdSeXgg4IJL21anJ_IY8OZf0d6D-w&s" },
+      { "title": "Santa 2025 - Primeros Pasos", "type": "Competición", "description": "2032 votos positivos · 1 comentario", "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3gmZVyvfeOVoi3URr-pc4U_YSFB9vx7JUSIEjSX5aUg&s" }
+    ]
+  },
+  "pageC4": {
+    "title": "Modelos",
+    "subtitle": "44,000 modelos de ML pre-entrenados y listos para desplegar.",
+    "icon": { "url": "https://storage.googleapis.com/kaggle-organizations/855/thumbnail.png", "alt": "Modelos" },
+    "cards": [
+      { "title": "Gemma", "type": "Google", "description": "Modelos ligeros y abiertos construidos a partir de la investigación que creó Gemini", "icon": "https://storage.googleapis.com/kaggle-organizations/855/thumbnail.png" },
+      { "title": "Keras Gemma", "type": "Keras", "description": "Implementación de Keras 3 que se ejecuta en JAX, TensorFlow y PyTorch", "icon": "https://storage.googleapis.com/kaggle-organizations/1202/thumbnail.png%3Fr=601" },
+      { "title": "DeepSeek R1", "type": "DeepSeek", "description": "Modelos de razonamiento de primera generación mediante aprendizaje por refuerzo a gran escala", "icon": "https://storage.googleapis.com/kaggle-organizations/4582/thumbnail.png" },
+      { "title": "Llama 2", "type": "Meta", "description": "Modelos pre-entrenados y ajustados de 7B a 70B parámetros", "icon": "https://storage.googleapis.com/kaggle-organizations/3837/thumbnail-2.png" }
+    ]
+  },
+  "pageC5": {
+    "title": "Competiciones",
+    "subtitle": "Mejora tus habilidades en nuestras competiciones, coorganizadas por organizaciones de investigación de clase mundial.",
+    "icon": { "url": "https://cdn-icons-png.flaticon.com/512/1055/1055673.png", "alt": "Competiciones" },
+    "cards": [
+      { "title": "ARC Prize 2026 - ARC-AGI-3", "type": "Destacada", "description": "$850,000 · Crea una IA capaz de inteligencia fluida", "icon": "https://www.kaggle.com/competitions/133468/images/thumbnail" },
+      { "title": "ARC Prize 2026 - ARC-AGI-2", "type": "Destacada", "description": "$700,000 · Crea una IA capaz de razonamiento novedoso", "icon": "https://www.kaggle.com/competitions/133468/images/thumbnail" },
+      { "title": "ARC Prize 2026 - Track de Artículos", "type": "Destacada", "description": "$450,000 · Documenta tu enfoque conceptual", "icon": "https://www.kaggle.com/competitions/133468/images/thumbnail" },
+      { "title": "Hackathon Gemma 4 Good", "type": "Destacada", "description": "$200,000 · Aprovecha el poder de Gemma 4", "icon": "https://www.kaggle.com/competitions/133468/images/thumbnail" }
+    ]
+  },
+  "pageA4": {
+    "title": "Aprende técnicas de vanguardia en competiciones y cursos de Kaggle",
+    "subtitle": "Las competiciones y cursos de Kaggle proporcionan un entorno del mundo real para aplicar lo que aprendes y conectar con otros profesionales de ML.",
+    "ctaGoogle": { "text": "Ver Todas las Soluciones", "to": "/solutions" },
+    "ctaEmail": { "text": "Compartir tu Solución", "to": "/share" },
+    "rightImage": { "url": "https://www.kaggle.com/static/images/home/logged-out/competitions-detail@1.png", "alt": "Soluciones" }
+  },
+  "pageC6": {
+    "title": "Análisis de Soluciones",
+    "subtitle": "Aprende técnicas de ML de vanguardia y lo que funcionó y no funcionó de los mejores competidores de Kaggle.",
+    "icon": { "url": "https://cdn-icons-png.flaticon.com/512/2941/2941348.png", "alt": "Soluciones" },
+    "cards": [
+      { "title": "Pares de Preguntas de Quora", "type": "1er Lugar", "description": "340 votos positivos · solución con modelo seq2seq", "icon": "https://cdn-icons-png.flaticon.com/512/2941/2941348.png" },
+      { "title": "Predicción de Tráfico Web", "type": "1er Lugar", "description": "458 votos positivos · enfoque de estacionalidad año tras año", "icon": "https://cdn-icons-png.flaticon.com/512/3135/3135715.png" },
+      { "title": "Predicción de Porto Seguro", "type": "1er Lugar", "description": "1099 votos positivos · solución sin fugas", "icon": "https://cdn-icons-png.flaticon.com/512/1055/1055664.png" },
+      { "title": "Sugerencia de Precios de Mercari", "type": "1er Lugar", "description": "249 votos positivos · solución increíble de competición", "icon": "https://cdn-icons-png.flaticon.com/512/190/190411.png" }
+    ]
+  },
+  "pageC7": {
+    "title": "Cursos",
+    "subtitle": "Obtén un certificado firmado y aprende nuevas técnicas en nuestros cursos prácticos sin costo.",
+    "icon": { "url": "https://cdn-icons-png.flaticon.com/512/190/190411.png", "alt": "Cursos" },
+    "cards": [
+      { "title": "Introducción a la Programación", "type": "5 horas", "description": "Comienza con Python, si no tienes experiencia en codificación", "icon": "https://www.kaggle.com/static/images/education/km/intro-to-programming.svg" },
+      { "title": "Python", "type": "5 horas", "description": "Aprende el lenguaje más importante para la ciencia de datos", "icon": "https://www.kaggle.com/static/images/education/km/python.svg" },
+      { "title": "Introducción al Machine Learning", "type": "3 horas", "description": "Aprende las ideas centrales del machine learning", "icon": "https://www.kaggle.com/static/images/education/km/intro-to-machine-learning.svg" },
+      { "title": "Pandas", "type": "4 horas", "description": "Resuelve desafíos prácticos para perfeccionar la manipulación de datos", "icon": "https://www.kaggle.com/static/images/education/km/pandas.svg" }
+    ]
+  },
+  "pageC8": {
+    "title": "Comunidad",
+    "subtitle": "Únete a 30 millones de científicos de datos, ingenieros de ML y entusiastas de todo el mundo.",
+    "icon": { "url": "https://cdn-icons-png.flaticon.com/512/1055/1055687.png", "alt": "Comunidad" },
+    "cards": [
+      { "title": "Foros", "type": "Discusión", "description": "Conecta con otros científicos de datos y obtén ayuda", "icon": "https://cdn-icons-png.flaticon.com/512/1055/1055687.png" },
+      { "title": "Grupos", "type": "Comunidad", "description": "Únete a grupos especializados en temas específicos", "icon": "https://cdn-icons-png.flaticon.com/512/3135/3135715.png" },
+      { "title": "Discord", "type": "Chat", "description": "Discusiones en tiempo real con la comunidad de Kaggle", "icon": "https://cdn-icons-png.flaticon.com/512/190/190411.png" },
+      { "title": "Eventos", "type": "Encuentros", "description": "Eventos virtuales y presenciales en todo el mundo", "icon": "https://cdn-icons-png.flaticon.com/512/2941/2941348.png" }
+    ]
+  },
+  "pageA5": {
+    "title": "Desarrolla tus habilidades de ML en una comunidad solidaria y servicial",
+    "subtitle": "La comunidad de Kaggle es un grupo diverso de 30 millones de científicos de datos, ingenieros de ML y entusiastas de todo el mundo.",
+    "ctaGoogle": { "text": "Unirse a la Comunidad", "to": "/community" },
+    "ctaEmail": { "text": "Más Información", "to": "/about" },
+    "rightImage": { "url": "https://www.kaggle.com/static/images/home/logged-out/discussions-landing@1.png", "alt": "Comunidad" }
+  }
+}

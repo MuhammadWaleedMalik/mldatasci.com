@@ -1,0 +1,12 @@
+{
+  "logoAlt": "MLDataSci 标志",
+  "nav": {
+    "login": "登录",
+    "signup": "注册",
+    "logout": "退出登录"
+  },
+  "languageSelector": {
+    "heading": "语言",
+    "changeLanguageLabel": "切换语言"
+  }
+}

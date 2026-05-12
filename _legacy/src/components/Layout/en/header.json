@@ -1,0 +1,16 @@
+{
+  "logoAlt": "{websiteName} Logo",
+  "nav": {
+    "joinChurches": "Join Churches",
+    "donate": "Donate",
+    "pledges": "Pledges",
+    "manageEvents": "Manage Events",
+    "login": "Login",
+    "signup": "Sign Up",
+    "logout": "Logout"
+  },
+  "languageSelector": {
+    "heading": "Languages",
+    "changeLanguageLabel": "Change Language"
+  }
+}

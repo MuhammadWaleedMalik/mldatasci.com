@@ -1,0 +1,25 @@
+{
+  "product": "プロダクト",
+  "resources": "リソース",
+  "company": "会社",
+  "links": {
+    "competitions": "コンペ",
+    "hackathons": "ハッカソン",
+    "benchmarks": "ベンチマーク",
+    "datasets": "データセット",
+    "notebooks": "ノートブック",
+    "documentation": "ドキュメント",
+    "blog": "ブログ",
+    "hostCompetition": "コンペ開催",
+    "apis": "API",
+    "community": "コミュニティガイドライン",
+    "team": "チーム",
+    "contact": "お問い合わせ",
+    "terms": "利用規約",
+    "privacy": "プライバシーポリシー"
+  },
+  "buttons": {
+    "learnMore": "詳細を見る",
+    "ok": "了解しました"
+  }
+}

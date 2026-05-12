@@ -1,0 +1,25 @@
+{
+  "product": "产品",
+  "resources": "资源",
+  "company": "公司",
+  "links": {
+    "competitions": "竞赛",
+    "hackathons": "黑客马拉松",
+    "benchmarks": "基准",
+    "datasets": "数据集",
+    "notebooks": "笔记本",
+    "documentation": "文档",
+    "blog": "博客",
+    "hostCompetition": "举办竞赛",
+    "apis": "接口",
+    "community": "社区指南",
+    "team": "团队",
+    "contact": "联系我们",
+    "terms": "条款",
+    "privacy": "隐私政策"
+  },
+  "buttons": {
+    "learnMore": "了解更多",
+    "ok": "知道了"
+  }
+}

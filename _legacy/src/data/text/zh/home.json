@@ -1,0 +1,164 @@
+{
+  "pageA": {
+    "title": "世界人工智能试验场",
+    "subtitle": "发现真正有效的AI。加入3000多万构建者、研究人员和实验室，通过众包基准测试、竞赛和黑客马拉松评估代理、模型和前沿技术。",
+    "ctaGoogle": { "text": "使用Google注册", "to": "/register/google" },
+    "ctaEmail": { "text": "使用邮箱注册", "to": "/register/email" },
+    "rightImage": { "url": "https://www.kaggle.com/static/images/home/logged-out/hero-illo.svg", "alt": "AI平台" }
+  },
+  "pageB": {
+    "title": "谁在Kaggle上？",
+    "subtitle": "加入由AI爱好者、专业人士和组织组成的多元化社区",
+    "icon": { "url": "https://www.kaggle.com/static/images/home/logged-out/ai-builders.svg", "alt": "社区" },
+    "cards": [
+      { "title": "AI构建者", "subtitle": "与世界顶尖高手测试你的AI技能。参与竞赛、学习和构建作品集。", "keyFeatures": ["竞赛与黑客马拉松", "可复现笔记本", "学习课程"], "icon": "https://www.kaggle.com/static/images/home/logged-out/ai-builders.svg" },
+      { "title": "组织", "subtitle": "将前沿挑战带给数百万人，揭示真正的技术前沿。", "keyFeatures": ["主办竞赛", "运行黑客马拉松", "寻找顶尖AI人才"], "icon": "https://www.kaggle.com/static/images/home/logged-out/organizations.svg" },
+      { "title": "研究人员", "subtitle": "在开放平台上开发、发布和维护严格的基准测试。", "keyFeatures": ["众包评估", "基准测试SDK", "资助计划"], "icon": "https://www.kaggle.com/static/images/home/logged-out/researchers.svg" }
+    ]
+  },
+  "pageC": {
+    "title": "最新与热门",
+    "subtitle": "Kaggle上的最新活动、重大公告和优先新闻。",
+    "icon": { "url": "https://storage.googleapis.com/kaggle-media/Images/Header_560x280_04-2.png", "alt": "新闻" },
+    "cards": [
+      { "title": "5天AI代理课程", "type": "公告", "description": "由谷歌主办的“5天AI代理：密集Vibe编码课程”现已开放注册", "icon": "https://storage.googleapis.com/kaggle-media/Images/Header_560x280_04-2.png" },
+      { "title": "基准研究资助", "type": "博客", "description": "申请计算资源和基础设施支持，用于新颖的研究基准", "icon": "https://storage.googleapis.com/kaggle-media/blog/research-grant.png" },
+      { "title": "竞赛启动：轨道战争", "type": "竞赛", "description": "受2010年星球大战启发，我们最新的模拟挑战", "icon": "https://storage.googleapis.com/kaggle-media/Images/Orbit.png" },
+      { "title": "标准化代理考试", "type": "博客", "description": "一个实验性MVP，无需设置即可测试你的AI代理", "icon": "https://images-ext-1.discordapp.net/external/rpWnThEeFpgquiBqnkuDsO-h5inX2a0FnYabeXwZZUU/https/storage.googleapis.com/kaggle-media/Images/30_Days_ML_Hero.png?format=webp&quality=lossless&width=2065&height=1798" },
+      { "title": "AI安全黑客马拉松2024", "type": "活动", "description": "加入我们，用一个周末构建稳健且安全的AI系统", "icon": "" },
+      { "title": "新数据集发布", "type": "数据集", "description": "一个用于LLM常识推理的具有挑战性的新基准", "icon": "" }
+    ]
+  },
+  "pageA1": {
+    "title": "使用基准测试验证你的模型",
+    "subtitle": "介绍Kaggle基准测试。使用我们的开源SDK运行严格评估，查看不同模型的表现。",
+    "ctaGoogle": { "text": "探索基准测试", "to": "/benchmarks" },
+    "ctaEmail": { "text": "查看文档", "to": "/docs" },
+    "rightImage": { "url": "https://www.kaggle.com/static/images/home/logged-out/benchmarks-research@1.png", "alt": "基准测试" }
+  },
+  "pageB1": {
+    "title": "基准测试",
+    "subtitle": "使用我们的基准测试SDK，免费为LLM和GenAI创建并运行自定义评估。",
+    "icon": { "url": "https://cdn-icons-png.flaticon.com/512/1055/1055687.png", "alt": "基准测试" },
+    "cards": [
+      { "title": "企业运营基准", "subtitle": "IBM Research · 研究基准", "keyFeatures": ["真实工作流", "领域特定评估", "企业就绪"], "icon": "https://cdn-icons-png.flaticon.com/512/2941/2941348.png" },
+      { "title": "FACTS基准套件", "subtitle": "Google · 研究基准", "keyFeatures": ["事实准确性", "基础评估", "Google DeepMind"], "icon": "https://cdn-icons-png.flaticon.com/512/3135/3135715.png" },
+      { "title": "WWTP工程基准", "subtitle": "Mehmet ISIK · 研究基准", "keyFeatures": ["流程链思维", "安全协议", "现场经验"], "icon": "https://cdn-icons-png.flaticon.com/512/1055/1055664.png" }
+    ]
+  },
+  "pageC1": {
+    "title": "用Kaggle应对你的下一个项目",
+    "subtitle": "在Kaggle上，你将找到下一个真实世界ML项目所需的所有资源和知识。",
+    "icon": { "url": "https://cdn-icons-png.flaticon.com/512/1827/1827384.png", "alt": "项目" },
+    "cards": [
+      { "title": "70万个数据集", "type": "资源", "description": "从鳄梨价格到视频游戏销售的高质量公共数据集", "icon": "https://cdn-icons-png.flaticon.com/512/2103/2103644.png" },
+      { "title": "170万个笔记本", "type": "资源", "description": "访问强大的笔记本环境，免费使用GPU和TPU", "icon": "https://cdn-icons-png.flaticon.com/512/190/190411.png" },
+      { "title": "44,000个模型", "type": "资源", "description": "来自领先组织的预训练、可部署的ML模型", "icon": "https://cdn-icons-png.flaticon.com/512/3135/3135712.png" }
+    ]
+  },
+  "pageA2": {
+    "title": "用Kaggle应对你的下一个项目",
+    "subtitle": "70万个高质量公共数据集。从鳄梨价格到视频游戏销售，包罗万象。",
+    "ctaGoogle": { "text": "探索数据集", "to": "/datasets" },
+    "ctaEmail": { "text": "上传数据集", "to": "/upload" },
+    "rightImage": { "url": "https://www.kaggle.com/static/images/home/logged-out/datasets-landing@1.png", "alt": "数据集" }
+  },
+  "pageC2": {
+    "title": "精选数据集",
+    "subtitle": "70万个高质量公共数据集。从鳄梨价格到视频游戏销售，包罗万象。",
+    "icon": { "url": "https://cdn-icons-png.flaticon.com/512/2103/2103644.png", "alt": "数据集" },
+    "cards": [
+      { "title": "比特币历史数据", "type": "数据集", "description": "来自精选交易所的比特币1分钟间隔数据，2012年1月至今", "icon": "https://storage.googleapis.com/kaggle-datasets-images/1346/2425/573bbb9b260839fc8208792d1e0ba7e5/dataset-thumbnail.jpg" },
+      { "title": "Fruits-360数据集", "type": "数据集", "description": "包含257种水果、蔬菜、坚果和种子的180079张图像的数据集", "icon": "https://storage.googleapis.com/kaggle-datasets-images/5857/8713/df2a86f4b6ecfff7996be179a4e8ebdf/dataset-thumbnail.jpg?t=2017-12-02-08-49-27" },
+      { "title": "国际足球比赛结果", "type": "数据集", "description": "超过49,000条国际足球比赛结果的最新数据集", "icon": "https://storage.googleapis.com/kaggle-datasets-images/4305/6656/174b3eae6099dbc6ef1149ce22eb3e5f/dataset-thumbnail.jpg?t=2017-11-10-00-33-18" },
+      { "title": "arXiv数据集", "type": "数据集", "description": "包含STEM领域170多万篇学术论文的arXiv数据集和元数据", "icon": "https://storage.googleapis.com/kaggle-datasets-images/612177/5023398/ed4470482e04000d11d3de82e2fb4389/dataset-thumbnail.png?t=2023-02-22-23-00-49" }
+    ]
+  },
+  "pageA3": {
+    "title": "笔记本",
+    "subtitle": "170万个公共笔记本，并可访问强大的笔记本环境，免费使用GPU和TPU。",
+    "ctaGoogle": { "text": "探索笔记本", "to": "/notebooks" },
+    "ctaEmail": { "text": "创建笔记本", "to": "/create" },
+    "rightImage": { "url": "https://www.kaggle.com/static/images/home/logged-out/notebooks-landing@1.png", "alt": "笔记本" }
+  },
+  "pageC3": {
+    "title": "精选笔记本",
+    "subtitle": "170万个公共笔记本，并可访问强大的笔记本环境，免费使用GPU和TPU。",
+    "icon": { "url": "https://cdn-icons-png.flaticon.com/512/190/190411.png", "alt": "笔记本" },
+    "cards": [
+      { "title": "第一天a - 从提示到行动", "type": "教程", "description": "107766 个赞 · 920 条评论", "icon": "https://cdn.vectorstock.com/i/500p/23/89/man-face-circle-icon-in-trendy-flat-style-vector-5782389.jpg" },
+      { "title": "让我（过度）烹饪！！！", "type": "竞赛", "description": "2955 个赞 · 26 条评论", "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwOgfWZYXkK1csAc0Xs6sfB18daZP3jCB0cNWDY_xykQ&s" },
+      { "title": "如何使用Kaggle笔记本", "type": "教程", "description": "2277 个赞 · 20 条评论", "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQW9X0P3OsLx0zGCpdSeXgg4IJL21anJ_IY8OZf0d6D-w&s" },
+      { "title": "圣诞老人2025 - 入门", "type": "竞赛", "description": "2032 个赞 · 1 条评论", "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3gmZVyvfeOVoi3URr-pc4U_YSFB9vx7JUSIEjSX5aUg&s" }
+    ]
+  },
+  "pageC4": {
+    "title": "模型",
+    "subtitle": "44,000个预训练、可部署的ML模型。",
+    "icon": { "url": "https://storage.googleapis.com/kaggle-organizations/855/thumbnail.png", "alt": "模型" },
+    "cards": [
+      { "title": "Gemma", "type": "Google", "description": "基于创造Gemini的研究构建的轻量级开放模型", "icon": "https://storage.googleapis.com/kaggle-organizations/855/thumbnail.png" },
+      { "title": "Keras Gemma", "type": "Keras", "description": "在JAX、TensorFlow和PyTorch上运行的Keras 3实现", "icon": "https://storage.googleapis.com/kaggle-organizations/1202/thumbnail.png%3Fr=601" },
+      { "title": "DeepSeek R1", "type": "DeepSeek", "description": "通过大规模强化学习实现的第一代推理模型", "icon": "https://storage.googleapis.com/kaggle-organizations/4582/thumbnail.png" },
+      { "title": "Llama 2", "type": "Meta", "description": "从70亿到700亿参数的预训练和微调模型", "icon": "https://storage.googleapis.com/kaggle-organizations/3837/thumbnail-2.png" }
+    ]
+  },
+  "pageC5": {
+    "title": "竞赛",
+    "subtitle": "在世界级研究机构联合主办的竞赛中磨练你的技能。",
+    "icon": { "url": "https://cdn-icons-png.flaticon.com/512/1055/1055673.png", "alt": "竞赛" },
+    "cards": [
+      { "title": "ARC Prize 2026 - ARC-AGI-3", "type": "精选", "description": "$850,000 · 创造具备流体智能的AI", "icon": "https://www.kaggle.com/competitions/133468/images/thumbnail" },
+      { "title": "ARC Prize 2026 - ARC-AGI-2", "type": "精选", "description": "$700,000 · 创造具备新颖推理能力的AI", "icon": "https://www.kaggle.com/competitions/133468/images/thumbnail" },
+      { "title": "ARC Prize 2026 - 论文赛道", "type": "精选", "description": "$450,000 · 记录你的概念性方法", "icon": "https://www.kaggle.com/competitions/133468/images/thumbnail" },
+      { "title": "Gemma 4 Good 黑客马拉松", "type": "精选", "description": "$200,000 · 利用Gemma 4的强大功能", "icon": "https://www.kaggle.com/competitions/133468/images/thumbnail" }
+    ]
+  },
+  "pageA4": {
+    "title": "在Kaggle竞赛与课程中学习前沿技术",
+    "subtitle": "Kaggle竞赛和课程提供了一个真实的环境来应用你所学到的知识，并与其他ML从业者交流。",
+    "ctaGoogle": { "text": "查看所有解决方案", "to": "/solutions" },
+    "ctaEmail": { "text": "分享你的解决方案", "to": "/share" },
+    "rightImage": { "url": "https://www.kaggle.com/static/images/home/logged-out/competitions-detail@1.png", "alt": "解决方案" }
+  },
+  "pageC6": {
+    "title": "解决方案解析",
+    "subtitle": "从顶尖Kaggle竞赛者那里学习前沿的ML技术，了解哪些方法有效，哪些无效。",
+    "icon": { "url": "https://cdn-icons-png.flaticon.com/512/2941/2941348.png", "alt": "解决方案" },
+    "cards": [
+      { "title": "Quora问题对", "type": "第1名", "description": "340 个赞 · seq2seq模型解决方案", "icon": "https://cdn-icons-png.flaticon.com/512/2941/2941348.png" },
+      { "title": "网络流量预测", "type": "第1名", "description": "458 个赞 · 年同比季节性方法", "icon": "https://cdn-icons-png.flaticon.com/512/3135/3135715.png" },
+      { "title": "Porto Seguro预测", "type": "第1名", "description": "1099 个赞 · 无泄漏解决方案", "icon": "https://cdn-icons-png.flaticon.com/512/1055/1055664.png" },
+      { "title": "Mercari价格建议", "type": "第1名", "description": "249 个赞 · 精彩的竞赛解决方案", "icon": "https://cdn-icons-png.flaticon.com/512/190/190411.png" }
+    ]
+  },
+  "pageC7": {
+    "title": "课程",
+    "subtitle": "在我们的免费实践课程中获取签名证书并学习新技术。",
+    "icon": { "url": "https://cdn-icons-png.flaticon.com/512/190/190411.png", "alt": "课程" },
+    "cards": [
+      { "title": "编程入门", "type": "5小时", "description": "即使没有编码经验，也能开始学习Python", "icon": "https://www.kaggle.com/static/images/education/km/intro-to-programming.svg" },
+      { "title": "Python", "type": "5小时", "description": "学习数据科学最重要的语言", "icon": "https://www.kaggle.com/static/images/education/km/python.svg" },
+      { "title": "机器学习入门", "type": "3小时", "description": "学习机器学习的核心理念", "icon": "https://www.kaggle.com/static/images/education/km/intro-to-machine-learning.svg" },
+      { "title": "Pandas", "type": "4小时", "description": "通过动手挑战完善数据处理技能", "icon": "https://www.kaggle.com/static/images/education/km/pandas.svg" }
+    ]
+  },
+  "pageC8": {
+    "title": "社区",
+    "subtitle": "加入来自世界各地的3000万数据科学家、ML工程师和爱好者。",
+    "icon": { "url": "https://cdn-icons-png.flaticon.com/512/1055/1055687.png", "alt": "社区" },
+    "cards": [
+      { "title": "论坛", "type": "讨论", "description": "与其他数据科学家联系并获得帮助", "icon": "https://cdn-icons-png.flaticon.com/512/1055/1055687.png" },
+      { "title": "小组", "type": "社区", "description": "加入针对特定主题的专业小组", "icon": "https://cdn-icons-png.flaticon.com/512/3135/3135715.png" },
+      { "title": "Discord", "type": "聊天", "description": "与Kaggle社区实时讨论", "icon": "https://cdn-icons-png.flaticon.com/512/190/190411.png" },
+      { "title": "活动", "type": "聚会", "description": "全球线上和线下活动", "icon": "https://cdn-icons-png.flaticon.com/512/2941/2941348.png" }
+    ]
+  },
+  "pageA5": {
+    "title": "在一个支持性强、乐于助人的社区中提升你的ML技能",
+    "subtitle": "Kaggle社区是一个由来自世界各地的3000万数据科学家、ML工程师和爱好者组成的多元化群体。",
+    "ctaGoogle": { "text": "加入社区", "to": "/community" },
+    "ctaEmail": { "text": "了解更多", "to": "/about" },
+    "rightImage": { "url": "https://www.kaggle.com/static/images/home/logged-out/discussions-landing@1.png", "alt": "社区" }
+  }
+}

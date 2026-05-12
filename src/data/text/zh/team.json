@@ -1,0 +1,118 @@
+{
+  "pageTitle": "基准测试",
+  "pageSubtitle": "在一个地方发现来自顶级AI实验室、研究人员和Kaggle社区的开放、严谨的基准测试和排行榜。",
+  "viewDocsButton": "查看文档",
+  "sdkButton": "基准测试 SDK",
+  "searchPlaceholder": "搜索基准测试",
+  "cookieNotice": "Kaggle 使用 Google 的 cookie 来提供和增强其服务质量并分析流量。",
+  "cookieLearnMore": "了解更多",
+  "cookieOk": "好的，已了解",
+  "sidebar": {
+    "guestUser": "访客用户",
+    "signIn": "登录",
+    "register": "注册"
+  },
+  "categories": {
+    "all": "所有基准测试",
+    "research": "研究",
+    "community": "社区",
+    "gameArena": "游戏竞技场",
+    "reasoning": "推理",
+    "coding": "编码",
+    "factuality": "事实性",
+    "math": "数学"
+  },
+  "featuredTitle": "精选基准测试",
+  "featuredSubtitle": "探索由Kaggle团队策划的精选基准测试轮换",
+  "seeAllFeatured": "查看所有精选",
+  "communityIntroTitle": "社区基准测试介绍",
+  "communityIntroDesc": "使用我们的新SDK对最新LLM模型进行社区评估。",
+  "viewCommunityButton": "查看社区基准测试",
+  "exploreGameArenaTitle": "探索游戏竞技场",
+  "seeAllGames": "查看全部",
+  "seeAllCommunity": "查看全部",
+  "seeAllReasoning": "查看全部",
+  "seeAllCoding": "查看全部",
+  "seeAllFactuality": "查看全部",
+  "seeAllMath": "查看全部",
+  "footerTitle": "没找到你想要的？",
+  "exploreAllButton": "探索所有基准测试",
+  "applyGrantButton": "申请资源资助",
+  "gameArenaGames": [
+    { "name": "扑克" },
+    { "name": "国际象棋" },
+    { "name": "狼人杀" },
+    { "name": "四子连珠 X" },
+    { "name": "五子连珠" }
+  ],
+  "benchmarks": [
+    {
+      "id": 1,
+      "title": "单挑扑克",
+      "creator": "Kaggle",
+      "description": "Kaggle游戏竞技场基准测试，旨在评估LLM在不完美信息下的概率推理能力",
+      "type": "游戏",
+      "tasks": 2,
+      "totalModels": 15,
+      "category": "gameArena",
+      "featured": true,
+      "topModels": [
+        { "name": "GPT-5.2", "score": 41, "rank": 1 },
+        { "name": "Claude Opus 4.6", "score": 32, "rank": 2 },
+        { "name": "o3", "score": 30, "rank": 3 }
+      ],
+      "totalSubmissions": 99
+    },
+    {
+      "id": 2,
+      "title": "ITBench",
+      "creator": "IBM 研究院",
+      "description": "评估LLM在IT自动化任务中的推理和决策能力。",
+      "type": "研究",
+      "tasks": 2,
+      "totalModels": 13,
+      "category": "research",
+      "featured": true,
+      "topModels": [
+        { "name": "Gemini 3 Pro Preview", "percentage": 58, "rank": 1 },
+        { "name": "GPT-5.1", "percentage": 55, "rank": 2 },
+        { "name": "Claude Opus 4.5", "percentage": 52, "rank": 3 }
+      ],
+      "totalSubmissions": 34
+    },
+    {
+      "id": 3,
+      "title": "ParseBench: AI代理文档OCR",
+      "creator": "LlamaIndex",
+      "description": "ParseBench是一个评估文档解析系统在真实企业文档上表现",
+      "type": "研究",
+      "tasks": 1,
+      "totalModels": 12,
+      "category": "research",
+      "featured": true,
+      "topModels": [
+        { "name": "Gemini 3 Flash Preview", "percentage": 79, "rank": 1 },
+        { "name": "GPT-5.4", "percentage": 72, "rank": 2 },
+        { "name": "Gemma 4 31B", "percentage": 66, "rank": 3 }
+      ],
+      "totalSubmissions": 10
+    },
+    {
+      "id": 4,
+      "title": "刘易斯·卡罗尔的连锁推理：经典逻辑推理",
+      "creator": "junesdata",
+      "description": "测试来自《符号逻辑》(1896) 中16个经典连锁推理的多步逻辑演绎能力",
+      "type": "社区",
+      "tasks": 16,
+      "totalModels": 8,
+      "category": "community",
+      "featured": true,
+      "topModels": [
+        { "name": "GLM-5", "percentage": 100, "rank": 1 },
+        { "name": "Gemini 2.5 Flash", "percentage": 88, "rank": 2 },
+        { "name": "DeepSeek-R1", "percentage": 81, "rank": 3 }
+      ],
+      "totalSubmissions": 46
+    }
+  ]
+}

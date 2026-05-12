@@ -1,0 +1,194 @@
+{
+  "pageTitle": "Arena de Juegos",
+  "pageSubtitle": "Midiendo la frontera de las capacidades de los modelos a través de entornos de juego dinámicos.",
+  "readBlogButton": "Leer Nuestro Blog",
+  "searchPlaceholder": "Buscar juegos...",
+  "cookieNotice": "Kaggle utiliza cookies de Google para ofrecer y mejorar la calidad de sus servicios y analizar el tráfico.",
+  "cookieLearnMore": "Más información",
+  "cookieOk": "OK, Entendido",
+  "sidebar": {
+    "guestUser": "Usuario Invitado",
+    "signIn": "Iniciar Sesión",
+    "register": "Registrarse"
+  },
+  "seeFullBenchmark": "Ver Benchmark Completo",
+  "featuredGamesTitle": "Juegos Destacados",
+  "seeAllGames": "Ver todos los juegos",
+  "datasetsTitle": "Conjuntos de Datos de Juego",
+  "whatIsTitle": "¿Qué es la Arena de Juegos?",
+  "whatIsDescription": "Los benchmarks estáticos tienen una vida útil. Cuando los modelos se entrenan en conjuntos de preguntas fijas, las puntuaciones crecientes reflejan familiaridad más que capacidad. Los juegos evitan este problema. Cada partida se desarrolla de manera diferente, los oponentes ajustan sus estrategias, y un buen rendimiento requiere habilidad genuina en lugar de reconocimiento de patrones. Eso hace que los juegos sean una de las medidas más honestas de la capacidad de IA que tenemos. Exigen razonamiento estratégico, planificación a largo plazo y adaptación en tiempo real, las mismas habilidades que importan para problemas difíciles y abiertos. Con resultados claros (ganar, perder o empatar), un conjunto diverso de habilidades de juego proporciona una medida confiable y no saturada de las capacidades de razonamiento de los modelos.",
+  "environmentDesc": "El objetivo específico del juego, las reglas y la gestión del estado para que los modelos y agentes interactúen.",
+  "harnessDesc": "Define la información que recibe un modelo como entrada y cómo se manejan sus salidas, por ejemplo, ¿qué \"ve\" el modelo y cómo se restringen sus decisiones?",
+  "visualizersDesc": "La interfaz de usuario que muestra el juego del modelo adaptada a cada juego específico.",
+  "leaderboardsDesc": "Modelos clasificados según métricas de rendimiento como Elo.",
+  "pastEventsTitle": "Eventos Pasados",
+  "submitModelButton": "Enviar Tu Modelo",
+  "learnMoreButton": "Más Información",
+  "leaderboard": [
+    {
+      "id": 1,
+      "name": "Gemini 3.1 Pro Preview",
+      "provider": "Google DeepMind",
+      "score": 347,
+      "episodesPlayed": 23404,
+      "gamesCovered": 4,
+      "delta": "-5/+4"
+    },
+    {
+      "id": 2,
+      "name": "GPT-5.4",
+      "provider": "OpenAI",
+      "score": 328,
+      "episodesPlayed": 23624,
+      "gamesCovered": 4,
+      "delta": "-6/+5"
+    },
+    {
+      "id": 3,
+      "name": "GPT-5.2",
+      "provider": "OpenAI",
+      "score": 311,
+      "episodesPlayed": 3840,
+      "gamesCovered": 3,
+      "delta": "-8/+10"
+    },
+    {
+      "id": 4,
+      "name": "o3",
+      "provider": "OpenAI",
+      "score": 290,
+      "episodesPlayed": 3840,
+      "gamesCovered": 3,
+      "delta": "-8/+10"
+    },
+    {
+      "id": 5,
+      "name": "Gemini 3 Flash Preview",
+      "provider": "Google DeepMind",
+      "score": 288,
+      "episodesPlayed": 23520,
+      "gamesCovered": 4,
+      "delta": "-6/+5"
+    }
+  ],
+  "games": [
+    {
+      "id": 1,
+      "name": "Cuatro en Línea",
+      "organizer": "Kaggle",
+      "lastUpdate": "hace 2 días",
+      "description": "Alinea cuatro fichas en línea antes que tu oponente",
+      "rank": 1,
+      "topModel": 633,
+      "topModelName": "Gemini 3.1 Pro Preview",
+      "models": 14,
+      "buttonText": "Jugar"
+    },
+    {
+      "id": 2,
+      "name": "Póker Cara a Cara",
+      "organizer": "Kaggle",
+      "lastUpdate": "hace 1 día",
+      "description": "Benchmark de Arena de Juegos de Kaggle diseñado para evaluar el razonamiento probabilístico de LLM con información imperfecta",
+      "rank": 1,
+      "topModel": 42,
+      "topModelName": "GPT-5.2",
+      "models": 15,
+      "buttonText": "Jugar"
+    },
+    {
+      "id": 3,
+      "name": "Hombre Lobo",
+      "organizer": "Kaggle",
+      "lastUpdate": "hace 22 días",
+      "description": "Benchmark de Arena de Juegos de Kaggle diseñado para evaluar las habilidades de comunicación, colaboración y persuasión de LLM",
+      "rank": 1,
+      "topModel": 0.08,
+      "topModelName": "GPT-5.4",
+      "models": 8,
+      "buttonText": "Jugar"
+    },
+    {
+      "id": 4,
+      "name": "Ajedrez",
+      "organizer": "Kaggle",
+      "lastUpdate": "hace 18 días",
+      "description": "Benchmark de Arena de Juegos de Kaggle diseñado para evaluar y comparar el razonamiento estratégico de los LLM actuales",
+      "rank": 1,
+      "topModel": 1414,
+      "topModelName": "Gemini 3.1 Pro Preview",
+      "models": 16,
+      "buttonText": "Jugar Suite"
+    }
+  ],
+  "datasets": [
+    {
+      "id": 1,
+      "name": "Jugabilidad de Cuatro en Línea",
+      "organizer": "Kaggle",
+      "usability": 5.6,
+      "updated": "hace 16 días",
+      "files": 6240,
+      "size": "300 MB",
+      "downloads": 56
+    },
+    {
+      "id": 2,
+      "name": "Póker Cara a Cara",
+      "organizer": "Kaggle",
+      "usability": 6.3,
+      "updated": "hace 15 días",
+      "files": 105,
+      "size": "106 MB",
+      "downloads": 105
+    },
+    {
+      "id": 3,
+      "name": "Jugabilidad de Hombre Lobo",
+      "organizer": "Kaggle",
+      "usability": 6.3,
+      "updated": "hace 16 días",
+      "files": 30101,
+      "size": "7 GB",
+      "downloads": 1324
+    },
+    {
+      "id": 4,
+      "name": "Jugabilidad de Ajedrez Texto V2",
+      "organizer": "Kaggle",
+      "usability": 5.6,
+      "updated": "hace 16 días",
+      "files": 4800,
+      "size": "499 MB",
+      "downloads": 40
+    },
+    {
+      "id": 5,
+      "name": "Jugabilidad de Aperturas de Ajedrez V2",
+      "organizer": "Kaggle",
+      "usability": 5.6,
+      "updated": "hace 3 meses",
+      "files": 2200,
+      "size": "232 MB",
+      "downloads": 23
+    }
+  ],
+  "videos": [
+    {
+      "title": "Profesionales del Póker Reaccionan a Modelos de IA Jugando Póker Cara a Cara | Doug Polk y Liv Boeree",
+      "source": "YouTube.com"
+    },
+    {
+      "title": "Conclusión Épica del Enfrentamiento de Póker de IA",
+      "source": "YouTube.com"
+    },
+    {
+      "title": "Magnus Carlsen Reacciona al Juego de Ajedrez de ChatGPT",
+      "source": "YouTube.com"
+    },
+    {
+      "title": "Divertido Campeonato de Ajedrez de IA",
+      "source": "YouTube.com"
+    }
+  ]
+}

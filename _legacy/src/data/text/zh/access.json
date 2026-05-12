@@ -1,0 +1,194 @@
+{
+  "pageTitle": "游戏竞技场",
+  "pageSubtitle": "通过动态游戏环境衡量模型能力的前沿水平。",
+  "readBlogButton": "阅读博客",
+  "searchPlaceholder": "搜索游戏...",
+  "cookieNotice": "Kaggle 使用 Google 的 cookie 来提供和增强其服务质量并分析流量。",
+  "cookieLearnMore": "了解更多",
+  "cookieOk": "好的，已了解",
+  "sidebar": {
+    "guestUser": "访客用户",
+    "signIn": "登录",
+    "register": "注册"
+  },
+  "seeFullBenchmark": "查看完整基准",
+  "featuredGamesTitle": "精选游戏",
+  "seeAllGames": "查看所有游戏",
+  "datasetsTitle": "游戏数据集",
+  "whatIsTitle": "什么是游戏竞技场？",
+  "whatIsDescription": "静态基准测试有其局限性。当模型在固定问题集上训练时，不断上升的分数反映的是熟悉度而非真实能力。游戏绕过了这个问题。每场比赛都不同，对手会调整策略，出色的表现需要真正的技能而非模式记忆。这使得游戏成为我们拥有的最诚实的AI能力衡量标准之一。它们需要战略推理、长期规划和实时适应——这些技能对于解决艰难的开放性问题同样重要。凭借清晰的结果（赢、输或平局），多样化的游戏技能基准为模型的推理能力提供了可靠、不会饱和的衡量标准。",
+  "environmentDesc": "具体的游戏目标、规则和状态管理，供模型和代理进行交互。",
+  "harnessDesc": "定义模型接收的输入信息以及如何处理其输出，例如模型“看到”什么？其决策如何被约束？",
+  "visualizersDesc": "显示模型游戏过程的用户界面，为每个特定游戏定制。",
+  "leaderboardsDesc": "根据Elo等表现指标对模型进行排名。",
+  "pastEventsTitle": "往期活动",
+  "submitModelButton": "提交您的模型",
+  "learnMoreButton": "了解更多",
+  "leaderboard": [
+    {
+      "id": 1,
+      "name": "Gemini 3.1 Pro Preview",
+      "provider": "Google DeepMind",
+      "score": 347,
+      "episodesPlayed": 23404,
+      "gamesCovered": 4,
+      "delta": "-5/+4"
+    },
+    {
+      "id": 2,
+      "name": "GPT-5.4",
+      "provider": "OpenAI",
+      "score": 328,
+      "episodesPlayed": 23624,
+      "gamesCovered": 4,
+      "delta": "-6/+5"
+    },
+    {
+      "id": 3,
+      "name": "GPT-5.2",
+      "provider": "OpenAI",
+      "score": 311,
+      "episodesPlayed": 3840,
+      "gamesCovered": 3,
+      "delta": "-8/+10"
+    },
+    {
+      "id": 4,
+      "name": "o3",
+      "provider": "OpenAI",
+      "score": 290,
+      "episodesPlayed": 3840,
+      "gamesCovered": 3,
+      "delta": "-8/+10"
+    },
+    {
+      "id": 5,
+      "name": "Gemini 3 Flash Preview",
+      "provider": "Google DeepMind",
+      "score": 288,
+      "episodesPlayed": 23520,
+      "gamesCovered": 4,
+      "delta": "-6/+5"
+    }
+  ],
+  "games": [
+    {
+      "id": 1,
+      "name": "四子连珠",
+      "organizer": "Kaggle",
+      "lastUpdate": "2天前",
+      "description": "在对手之前将四个棋子连成一条线",
+      "rank": 1,
+      "topModel": 633,
+      "topModelName": "Gemini 3.1 Pro Preview",
+      "models": 14,
+      "buttonText": "开始游戏"
+    },
+    {
+      "id": 2,
+      "name": "单挑扑克",
+      "organizer": "Kaggle",
+      "lastUpdate": "1天前",
+      "description": "Kaggle游戏竞技场基准测试，旨在评估LLM在不完美信息下的概率推理能力",
+      "rank": 1,
+      "topModel": 42,
+      "topModelName": "GPT-5.2",
+      "models": 15,
+      "buttonText": "开始游戏"
+    },
+    {
+      "id": 3,
+      "name": "狼人杀",
+      "organizer": "Kaggle",
+      "lastUpdate": "22天前",
+      "description": "Kaggle游戏竞技场基准测试，旨在评估LLM的沟通、协作和说服能力",
+      "rank": 1,
+      "topModel": 0.08,
+      "topModelName": "GPT-5.4",
+      "models": 8,
+      "buttonText": "开始游戏"
+    },
+    {
+      "id": 4,
+      "name": "国际象棋",
+      "organizer": "Kaggle",
+      "lastUpdate": "18天前",
+      "description": "Kaggle游戏竞技场基准测试，旨在评估和比较当今LLM的战略推理能力",
+      "rank": 1,
+      "topModel": 1414,
+      "topModelName": "Gemini 3.1 Pro Preview",
+      "models": 16,
+      "buttonText": "开始游戏"
+    }
+  ],
+  "datasets": [
+    {
+      "id": 1,
+      "name": "四子连珠游戏数据",
+      "organizer": "Kaggle",
+      "usability": 5.6,
+      "updated": "16天前",
+      "files": 6240,
+      "size": "300 MB",
+      "downloads": 56
+    },
+    {
+      "id": 2,
+      "name": "单挑扑克数据",
+      "organizer": "Kaggle",
+      "usability": 6.3,
+      "updated": "15天前",
+      "files": 105,
+      "size": "106 MB",
+      "downloads": 105
+    },
+    {
+      "id": 3,
+      "name": "狼人杀游戏数据",
+      "organizer": "Kaggle",
+      "usability": 6.3,
+      "updated": "16天前",
+      "files": 30101,
+      "size": "7 GB",
+      "downloads": 1324
+    },
+    {
+      "id": 4,
+      "name": "国际象棋文本游戏数据 V2",
+      "organizer": "Kaggle",
+      "usability": 5.6,
+      "updated": "16天前",
+      "files": 4800,
+      "size": "499 MB",
+      "downloads": 40
+    },
+    {
+      "id": 5,
+      "name": "国际象棋开局游戏数据 V2",
+      "organizer": "Kaggle",
+      "usability": 5.6,
+      "updated": "3个月前",
+      "files": 2200,
+      "size": "232 MB",
+      "downloads": 23
+    }
+  ],
+  "videos": [
+    {
+      "title": "扑克职业选手对AI模型单挑扑克的反应 | Doug Polk & Liv Boeree",
+      "source": "YouTube.com"
+    },
+    {
+      "title": "AI扑克对决的史诗结局",
+      "source": "YouTube.com"
+    },
+    {
+      "title": "Magnus Carlsen 对 ChatGPT 国际象棋游戏的反应",
+      "source": "YouTube.com"
+    },
+    {
+      "title": " hilarious AI 国际象棋锦标赛",
+      "source": "YouTube.com"
+    }
+  ]
+}

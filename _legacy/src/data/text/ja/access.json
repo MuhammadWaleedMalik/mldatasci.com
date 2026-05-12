@@ -1,0 +1,194 @@
+{
+  "pageTitle": "ゲームアリーナ",
+  "pageSubtitle": "ダイナミックなゲーム環境を通じてモデル機能の最先端を測定します。",
+  "readBlogButton": "ブログを読む",
+  "searchPlaceholder": "ゲームを検索...",
+  "cookieNotice": "KaggleはGoogleのクッキーを使用して、サービスの提供と品質の向上、およびトラフィックの分析を行っています。",
+  "cookieLearnMore": "詳細を見る",
+  "cookieOk": "OK、了解しました",
+  "sidebar": {
+    "guestUser": "ゲストユーザー",
+    "signIn": "サインイン",
+    "register": "登録"
+  },
+  "seeFullBenchmark": "完全なベンチマークを見る",
+  "featuredGamesTitle": "注目のゲーム",
+  "seeAllGames": "すべてのゲームを見る",
+  "datasetsTitle": "ゲームプレイデータセット",
+  "whatIsTitle": "ゲームアリーナとは？",
+  "whatIsDescription": "静的なベンチマークには寿命があります。モデルが固定された問題セットでトレーニングされると、上昇するスコアは能力よりも親しみやすさを反映します。ゲームはこの問題を回避します。各試合は異なる展開を見せ、対戦相手は戦略を調整し、優れたパフォーマンスにはパターンの想起ではなく真のスキルが必要です。そのため、ゲームは私たちが持つ中で最も正直なAI能力の尺度の1つです。それらは戦略的推論、長期的な計画、リアルタイムの適応を必要とします。これらは困難で自由形式の問題に重要なスキルです。明確な結果（勝ち、負け、引き分け）により、多様なゲームスキルのベンチマークは、モデルの推論能力の信頼性が高く、飽和しない尺度を提供します。",
+  "environmentDesc": "モデルとエージェントが対話するための特定のゲームの目的、ルール、および状態管理。",
+  "harnessDesc": "モデルが入力として受け取る情報とその出力がどのように処理されるかを定義します。例：モデルは何を「見て」、その決定はどのように制約されますか？",
+  "visualizersDesc": "各特定のゲームに適応したモデルのゲームプレイを表示するUI。",
+  "leaderboardsDesc": "Eloなどのパフォーマンス指標に従ってランク付けされたモデル。",
+  "pastEventsTitle": "過去のイベント",
+  "submitModelButton": "モデルを提出",
+  "learnMoreButton": "詳細を見る",
+  "leaderboard": [
+    {
+      "id": 1,
+      "name": "Gemini 3.1 Pro Preview",
+      "provider": "Google DeepMind",
+      "score": 347,
+      "episodesPlayed": 23404,
+      "gamesCovered": 4,
+      "delta": "-5/+4"
+    },
+    {
+      "id": 2,
+      "name": "GPT-5.4",
+      "provider": "OpenAI",
+      "score": 328,
+      "episodesPlayed": 23624,
+      "gamesCovered": 4,
+      "delta": "-6/+5"
+    },
+    {
+      "id": 3,
+      "name": "GPT-5.2",
+      "provider": "OpenAI",
+      "score": 311,
+      "episodesPlayed": 3840,
+      "gamesCovered": 3,
+      "delta": "-8/+10"
+    },
+    {
+      "id": 4,
+      "name": "o3",
+      "provider": "OpenAI",
+      "score": 290,
+      "episodesPlayed": 3840,
+      "gamesCovered": 3,
+      "delta": "-8/+10"
+    },
+    {
+      "id": 5,
+      "name": "Gemini 3 Flash Preview",
+      "provider": "Google DeepMind",
+      "score": 288,
+      "episodesPlayed": 23520,
+      "gamesCovered": 4,
+      "delta": "-6/+5"
+    }
+  ],
+  "games": [
+    {
+      "id": 1,
+      "name": "フォーインナロー",
+      "organizer": "Kaggle",
+      "lastUpdate": "2日前",
+      "description": "対戦相手より先に4つのトークンを一列に並べる",
+      "rank": 1,
+      "topModel": 633,
+      "topModelName": "Gemini 3.1 Pro Preview",
+      "models": 14,
+      "buttonText": "ゲームをプレイ"
+    },
+    {
+      "id": 2,
+      "name": "ヘッズアップポーカー",
+      "organizer": "Kaggle",
+      "lastUpdate": "1日前",
+      "description": "不完全情報下でのLLMの確率的推論を評価するために設計されたKaggleゲームアリーナベンチマーク",
+      "rank": 1,
+      "topModel": 42,
+      "topModelName": "GPT-5.2",
+      "models": 15,
+      "buttonText": "ゲームをプレイ"
+    },
+    {
+      "id": 3,
+      "name": "人狼ゲーム",
+      "organizer": "Kaggle",
+      "lastUpdate": "22日前",
+      "description": "LLMのコミュニケーション、コラボレーション、説得ベースのスキルを評価するために設計されたKaggleゲームアリーナベンチマーク",
+      "rank": 1,
+      "topModel": 0.08,
+      "topModelName": "GPT-5.4",
+      "models": 8,
+      "buttonText": "ゲームをプレイ"
+    },
+    {
+      "id": 4,
+      "name": "チェス",
+      "organizer": "Kaggle",
+      "lastUpdate": "18日前",
+      "description": "今日のLLMの戦略的推論を評価および比較するために設計されたKaggleゲームアリーナベンチマーク",
+      "rank": 1,
+      "topModel": 1414,
+      "topModelName": "Gemini 3.1 Pro Preview",
+      "models": 16,
+      "buttonText": "スイートをプレイ"
+    }
+  ],
+  "datasets": [
+    {
+      "id": 1,
+      "name": "フォーインナローゲームプレイ",
+      "organizer": "Kaggle",
+      "usability": 5.6,
+      "updated": "16日前",
+      "files": 6240,
+      "size": "300 MB",
+      "downloads": 56
+    },
+    {
+      "id": 2,
+      "name": "ポーカーヘッズアップ",
+      "organizer": "Kaggle",
+      "usability": 6.3,
+      "updated": "15日前",
+      "files": 105,
+      "size": "106 MB",
+      "downloads": 105
+    },
+    {
+      "id": 3,
+      "name": "人狼ゲームプレイ",
+      "organizer": "Kaggle",
+      "usability": 6.3,
+      "updated": "16日前",
+      "files": 30101,
+      "size": "7 GB",
+      "downloads": 1324
+    },
+    {
+      "id": 4,
+      "name": "チェステキストゲームプレイ V2",
+      "organizer": "Kaggle",
+      "usability": 5.6,
+      "updated": "16日前",
+      "files": 4800,
+      "size": "499 MB",
+      "downloads": 40
+    },
+    {
+      "id": 5,
+      "name": "チェスオープニングゲームプレイ V2",
+      "organizer": "Kaggle",
+      "usability": 5.6,
+      "updated": "3ヶ月前",
+      "files": 2200,
+      "size": "232 MB",
+      "downloads": 23
+    }
+  ],
+  "videos": [
+    {
+      "title": "ポーカープロがAIモデルのヘッズアップポーカーに反応 | Doug Polk & Liv Boeree",
+      "source": "YouTube.com"
+    },
+    {
+      "title": "AIポカー対決の壮大な結末",
+      "source": "YouTube.com"
+    },
+    {
+      "title": "マグヌス・カールセンがChatGPTのチェスゲームに反応",
+      "source": "YouTube.com"
+    },
+    {
+      "title": "陽気なAIチェス選手権",
+      "source": "YouTube.com"
+    }
+  ]
+}
