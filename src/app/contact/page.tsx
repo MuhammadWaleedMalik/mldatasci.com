@@ -109,7 +109,7 @@ export default function ContactPage() {
                 </div>
                 <div>
                   <p className="text-sm font-semibold text-gray-900">Email</p>
-                  <p className="text-gray-600">{settings?.contactEmail || pageContent.contactInfo.email}</p>
+                  <p className="text-gray-600">contact@mldatasci.invalid</p>
                 </div>
               </div>
               <div className="flex items-start">
@@ -118,7 +118,7 @@ export default function ContactPage() {
                 </div>
                 <div>
                   <p className="text-sm font-semibold text-gray-900">Phone</p>
-                  <p className="text-gray-600">{settings?.contactPhone || pageContent.contactInfo.phone}</p>
+                  <p className="text-gray-600">12345678</p>
                 </div>
               </div>
               <div className="flex items-start">
