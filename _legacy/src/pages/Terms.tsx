@@ -107,7 +107,7 @@ const Terms: React.FC = () => {
               className="font-medium hover:underline"
               style={{ color: primaryColor }}
             >
-              privacy@info.com
+              contact@mldatasci.invalid
             </a>
           </p>
         </div>
