@@ -113,7 +113,7 @@ export default function LoginPage() {
         
         <div className="mt-6 text-center">
             <p className="text-xs text-gray-400">
-                Demo Admin: admin@gmail.com / admin@123456
+                <a href="/site-admin/" className="underline">MLDataSci admin sign-in</a>
             </p>
         </div>
       </motion.div>
