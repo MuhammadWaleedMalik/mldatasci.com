@@ -156,7 +156,7 @@ export default function ContactPage() {
                 <input
                   type="email"
                   className="w-full p-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition"
-                  placeholder="your@email.com"
+                  placeholder="you@example.invalid"
                 />
               </div>
               <div>
