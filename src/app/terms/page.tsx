@@ -104,11 +104,11 @@ export default function TermsPage() {
           <p className="text-gray-600">
             If you have any questions about these terms, please contact us at{' '}
             <a
-              href="mailto:privacy@info.com"
+              href="mailto:mldatasci@info.com"
               className="font-medium hover:underline"
               style={{ color: primaryColor }}
             >
-              privacy@info.com
+              mldatasci@info.com
             </a>
           </p>
         </div>

@@ -18,7 +18,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "MLDataSci - Machine Learning & Data Science Platform",
+  icons: {"icon":"/mldatasci.ico"},
+
+  title: "mldatasci",
   description: "A platform for competitions, benchmarks, and datasets in Machine Learning and Data Science.",
 };
 
