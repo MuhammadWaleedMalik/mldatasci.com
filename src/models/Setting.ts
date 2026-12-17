@@ -8,11 +8,11 @@ const SettingSchema = new Schema(
     },
     contactEmail: {
       type: String,
-      default: 'support@mldatasci.com',
+      default: 'contact@mldatasci.invalid',
     },
     contactPhone: {
       type: String,
-      default: '+1 234 567 890',
+      default: '12345678',
     },
     address: {
       type: String,
