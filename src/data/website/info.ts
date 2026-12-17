@@ -3,8 +3,8 @@ import { WebsiteInfo } from '../../types';
 export const websiteInfo: WebsiteInfo = {
   name: "mldatasci.com",
   slogan: "Your AI-Powered Global Tax & Royalty Data Command Center",
-  logo: "/images/assests/logo.png",
-  favicon: "/images/assests/logo.png",
+  logo: "/mldatasci.ico",
+  favicon: "/mldatasci.ico",
   linkedin : "d" ,
   instagram : "d" , 
   mail      : "experts@gmail.com" ,

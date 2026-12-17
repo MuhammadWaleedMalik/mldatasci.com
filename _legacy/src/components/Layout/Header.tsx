@@ -57,7 +57,7 @@ const Header = () => {
 
         {/* 🔵 LEFT: LOGO + NAME */}
         <Link to="/" className="flex items-center gap-2">
-          <img src="/logo.png" className="w-9 h-9 rounded-md" />
+          <img src="/mldatasci.ico" className="w-9 h-9 rounded-md" />
           <span className="text-xl font-bold text-indigo-600">
             MLDataSci
           </span>
