@@ -123,11 +123,11 @@ export default function FaqsPage() {
           <p className="text-gray-600">
             If you have any further questions, please contact us at{' '}
             <a
-              href="mailto:mldatasci@info.com"
+              href="mailto:contact@mldatasci.invalid"
               className="font-medium hover:underline"
               style={{ color: primaryColor }}
             >
-              mldatasci@info.com
+              contact@mldatasci.invalid
             </a>
           </p>
         </div>
